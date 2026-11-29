@@ -1521,3 +1521,163 @@ html[data-phone-travel] .np-phone-slot > .phone {
     scrollbar-color: #ff4655 #08111a;
   }
 }
+
+/* ═══ loader: the "VALSYNC LINK" handoff, in the store-art look ══════════
+   Same markup and dismiss script as before (app/layout.tsx); only the skin
+   changes: navy ground, red diagonal slabs at the edges, a red hairline
+   sweep with diamond markers, a square card, red step bars. */
+
+.auth-loader {
+  background:
+    radial-gradient(60% 50% at 50% 62%, rgb(255 70 85 / 0.1), transparent 70%),
+    linear-gradient(180deg, #0b151d 0%, #101e29 100%);
+  overflow: hidden;
+}
+.auth-loader::before,
+.auth-loader::after {
+  content: "";
+  position: absolute;
+  width: clamp(80px, 10vw, 170px);
+  height: clamp(300px, 34vw, 520px);
+  background: linear-gradient(90deg, #ff4655, #e8303f);
+  pointer-events: none;
+}
+.auth-loader::before {
+  left: 0;
+  bottom: 4%;
+  clip-path: polygon(0 18%, 100% 44%, 100% 78%, 0 52%);
+}
+.auth-loader::after {
+  right: 0;
+  top: 6%;
+  clip-path: polygon(0 48%, 100% 22%, 100% 56%, 0 82%);
+}
+.auth-loader-beam {
+  background: linear-gradient(90deg, transparent, rgb(255 70 85 / 0.7) 50%, transparent);
+}
+/* diamond markers on hairlines, top corners, as on every section */
+.auth-loader-scan::before,
+.auth-loader-scan::after {
+  content: "";
+  position: absolute;
+  top: 40px;
+  width: 92px;
+  height: 14px;
+  background:
+    linear-gradient(rgb(207 221 225 / 0.35), rgb(207 221 225 / 0.35)) 0 50% / 64px 2px no-repeat;
+}
+.auth-loader-scan::before {
+  left: 24px;
+  background-position: right 0 top 50%;
+}
+.auth-loader-scan::after {
+  right: 24px;
+}
+.auth-loader-card {
+  width: min(360px, 84vw);
+  padding: 30px 26px 24px;
+  clip-path: none;
+  background: rgb(18 33 44 / 0.88);
+  border: 1px solid rgb(207 221 225 / 0.16);
+  box-shadow: 0 30px 80px -30px rgb(0 0 0 / 0.8);
+  text-align: center;
+}
+.auth-loader-card::before,
+.auth-loader-card::after {
+  content: "";
+  position: absolute;
+  top: -7px;
+  width: 12px;
+  height: 12px;
+  border: 2px solid #ff4655;
+  background: #0b151d;
+  transform: rotate(45deg);
+}
+.auth-loader-card::before {
+  left: -7px;
+}
+.auth-loader-card::after {
+  right: -7px;
+}
+.auth-loader-head {
+  flex-direction: column;
+  gap: 14px;
+  padding-bottom: 20px;
+  border-bottom-color: rgb(207 221 225 / 0.14);
+}
+.auth-loader-logo img {
+  width: 40px;
+  height: 40px;
+}
+.auth-loader-title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.5rem;
+  letter-spacing: 0.14em;
+  padding-inline-start: 0.14em;
+  color: #f7f4ed;
+}
+.auth-loader-title::after {
+  content: "";
+  width: 56px;
+  height: 4px;
+  background: #ff4655;
+}
+.auth-loader-subtitle {
+  margin-top: 4px;
+  font-family: var(--font-ui);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  color: rgb(247 244 237 / 0.5);
+}
+.auth-loader-steps {
+  gap: 6px;
+  margin: 22px 0 16px;
+}
+.auth-loader-step-bar {
+  height: 3px;
+  background: rgb(207 221 225 / 0.12);
+}
+.auth-loader-step-bar::after {
+  background: #ff4655;
+}
+.auth-loader-step-label,
+.auth-loader-status {
+  font-family: var(--font-ui);
+  font-weight: 600;
+  color: #8fa3ab;
+}
+.auth-loader-step-label {
+  font-size: 0.6875rem;
+  letter-spacing: 0.12em;
+}
+.auth-loader-status {
+  font-size: 0.8125rem;
+  letter-spacing: 0.16em;
+  color: #cfdde1;
+}
+.auth-loader-dot {
+  width: 7px;
+  height: 7px;
+  transform: rotate(45deg);
+  background: #ff4655;
+}
+@media (prefers-reduced-motion: reduce) {
+  .auth-loader-beam,
+  .auth-loader-step-bar::after,
+  .auth-loader-dot {
+    animation: none;
+  }
+  .auth-loader-step-bar::after {
+    transform: scaleX(1);
+  }
+}
+@media (max-width: 640px) {
+  .auth-loader-scan::before,
+  .auth-loader-scan::after {
+    display: none;
+  }
+}
