@@ -1,7 +1,7 @@
 "use client";
 import { useI18n } from "@/lib/i18n";
 import SoonBadges from "./hud/SoonBadge";
-import StoreIcon from "./hud/StoreIcon";
+import PlayDownloadIcon from "./hud/PlayDownloadIcon";
 import TwoTone from "./TwoTone";
 
 const PLAY_URL = "https://play.google.com/store/apps/details?id=com.valsync.app";
@@ -19,7 +19,7 @@ export default function FinalCta() {
           <p className="np-lead">{t("appGallery.ctaLead")}</p>
           <div className="np-actions">
             <a className="np-btn" href={PLAY_URL} target="_blank" rel="noreferrer noopener">
-              <StoreIcon store="play" size={18} />
+              <PlayDownloadIcon size={18} />
               {t("fcta.download")}
             </a>
             <a

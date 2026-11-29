@@ -1,7 +1,7 @@
 "use client";
 import { Check } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
-import StoreIcon from "./hud/StoreIcon";
+import PlayDownloadIcon from "./hud/PlayDownloadIcon";
 
 const PLAY_URL = "https://play.google.com/store/apps/details?id=com.valsync.app";
 
@@ -21,8 +21,8 @@ export default function Pricing() {
   const { t } = useI18n();
 
   return (
-    <section className="np-section np-price np-slabs" id="pricing">
-      <span className="np-slab np-slab--left" aria-hidden />
+    <section className="np-section np-price" id="pricing">
+      <span className="np-slab-layer" aria-hidden><span className="np-slab np-slab--left" /></span>
       <div className="np-wrap np-grid">
         <p className="np-display np-price-word" aria-hidden>
           {t("pricing.free_price")}
@@ -57,7 +57,7 @@ export default function Pricing() {
           </dl>
           <div className="np-actions">
             <a className="np-btn" href={PLAY_URL} target="_blank" rel="noreferrer noopener">
-              <StoreIcon store="play" size={18} />
+              <PlayDownloadIcon size={18} />
               {t("pricing.starter.cta")}
             </a>
           </div>

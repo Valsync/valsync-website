@@ -118,3 +118,11 @@ One authored entrance: when the loader leaves, the hero title lines rise out of 
 ## 8. Store-art layer (Nov 2026)
 
 The site now wears the Google Play listing art (`VALSYNC/store-listing/2026-11-panorama`): navy ground `#0B151D` to `#101E29`, faint teal contour maps (`web/public/img/bg-topo.svg`, cut from the panorama source), red diagonal slabs on section edges, red diamond markers on hairlines at section corners, the spaced VALSYNC mark with a red bar, and two-tone headlines: first line bone, second line red (`web/components/TwoTone.tsx`; on the red close the second line is bone). The hero has no visible headline: the muted trailer (`web/public/video/hero-trailer.*`) leads, with a pause button, a still poster under reduced motion or Save-Data, and only the Google Play button and web app link over it. The store gallery section shows the eight listing images in a scroll-snap rail.
+
+## 9. The live phone
+
+The home page has one phone (`web/components/phone/`). It starts in the hero slot and, as the visitor scrolls, flies into the screen-gallery slot (cubic ease, a slight turn and lift at mid-flight) and docks there (`TravelingPhone.tsx`). The phone is interactive (`InteractivePhone.tsx`): the bottom bar, Open Lobby, Agent Mastery and the Agent ID / Rewards tabs are tap targets mapped onto the real screenshots; sideways swipes change tabs; screens slide like the app's; taps ripple; screens without a capture answer with a short "opens in the app" note. Hero phone, gallery index and docked phone share one state (`PhoneState.tsx`). Under reduced motion the flight is off and each slot keeps its own static, still-interactive phone.
+
+## 10. The carried download button
+
+When the hero's Google Play button scrolls away it folds into a 52px red circle (`web/components/FloatingDownload.tsx`) and glides to a place where it never sits on text: the empty right margin outside the content column on desktop, a gap opened in the middle of the tab bar on phones. It steps aside whenever another Google Play button is on screen. Every Google Play icon (`hud/PlayDownloadIcon.tsx`) flips to a download arrow, holds two seconds, and flips back, all on one shared clock; under reduced motion it stays the Play mark.

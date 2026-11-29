@@ -4,7 +4,7 @@ import { motion, useScroll, useSpring } from "framer-motion";
 import { useI18n } from "@/lib/i18n";
 import { WEB_APP_URL } from "@/lib/companion";
 import LangSwitch from "./LangSwitch";
-import StoreIcon from "./hud/StoreIcon";
+import PlayDownloadIcon from "./hud/PlayDownloadIcon";
 
 // Dev serves the Next app at :3000 with real routes (/privacy); the static
 // export + root mirror are flat files at the same level, so pages link as
@@ -53,7 +53,7 @@ export default function Nav() {
               {t("companion.open")}
             </a>
             <a className="np-btn np-btn--sm nav-get" href={PLAY_URL} target="_blank" rel="noreferrer noopener">
-              <StoreIcon store="play" size={14} />
+              <PlayDownloadIcon size={14} />
               {t("nav.download")}
             </a>
             {/* Narrow bars keep the one action that matters on a phone. */}

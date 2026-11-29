@@ -2,7 +2,7 @@
 import { useRef } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import Mark from "./hud/Mark";
-import StoreIcon from "./hud/StoreIcon";
+import PlayDownloadIcon from "./hud/PlayDownloadIcon";
 
 const B = process.env.NEXT_PUBLIC_BASE_PATH;
 const PLAY_URL = "https://play.google.com/store/apps/details?id=com.valsync.app";
@@ -65,7 +65,7 @@ export default function StoreGallery() {
               <ChevronRight size={20} strokeWidth={2.25} aria-hidden />
             </button>
             <a className="np-btn" href={PLAY_URL} target="_blank" rel="noreferrer noopener">
-              <StoreIcon store="play" size={18} />
+              <PlayDownloadIcon size={18} />
               See it on Google Play
             </a>
           </div>

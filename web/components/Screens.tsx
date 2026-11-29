@@ -1,12 +1,10 @@
 "use client";
 
-import { useState } from "react";
 import { useI18n } from "@/lib/i18n";
-import PhoneFrame from "./PhoneFrame";
+import InteractivePhone from "./phone/InteractivePhone";
+import { SCREENS, usePhone } from "./phone/PhoneState";
 import TwoTone from "./TwoTone";
 
-const B = process.env.NEXT_PUBLIC_BASE_PATH;
-const SCREENS = ["home", "career", "mastery", "loadout", "party", "rewards"] as const;
 
 /**
  * The screen index is the poster's type: six names set large, and choosing
@@ -14,11 +12,11 @@ const SCREENS = ["home", "career", "mastery", "loadout", "party", "rewards"] as 
  */
 export default function Screens() {
   const { t } = useI18n();
-  const [active, setActive] = useState<(typeof SCREENS)[number]>("home");
+  const { screen: active, go: setActive } = usePhone();
 
   return (
-    <section className="np-section np-slabs" id="app">
-      <span className="np-slab np-slab--right" aria-hidden />
+    <section className="np-section" id="app">
+      <span className="np-slab-layer" aria-hidden><span className="np-slab np-slab--right" /></span>
       <div className="np-wrap">
         <div className="np-grid np-screens-head">
           <h2 className="np-display np-h2"><TwoTone text={t("appGallery.title")} /></h2>
@@ -49,16 +47,8 @@ export default function Screens() {
           </div>
 
           <div className="np-screens-stage">
-            <div id="app-gallery-preview">
-              <PhoneFrame
-                key={active}
-                src={`${B}/img/app-${active}.webp`}
-                alt={t(`appGallery.${active}.alt`)}
-                width="540"
-                height="1200"
-                loading="lazy"
-                decoding="async"
-              />
+            <div id="app-gallery-preview" className="np-phone-slot np-screens-phone" data-phone-slot="screens">
+              <InteractivePhone />
             </div>
             <p className="np-fine">{t("appGallery.disclaimer")}</p>
           </div>

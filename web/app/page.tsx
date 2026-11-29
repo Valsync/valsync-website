@@ -1,4 +1,7 @@
 import Hero from "@/components/Hero";
+import { PhoneProvider } from "@/components/phone/PhoneState";
+import TravelingPhone from "@/components/phone/TravelingPhone";
+import FloatingDownload from "@/components/FloatingDownload";
 import Screens from "@/components/Screens";
 import StoreGallery from "@/components/StoreGallery";
 import Faq from "@/components/Faq";
@@ -9,7 +12,10 @@ import FinalCta from "@/components/FinalCta";
 // looks like, what it tells you, how it compares, what it costs.
 export default function Home() {
   return (
+    <PhoneProvider>
     <main id="content">
+      <TravelingPhone />
+      <FloatingDownload />
       <Hero />
       <Screens />
       <StoreGallery />
@@ -17,5 +23,6 @@ export default function Home() {
       <Pricing />
       <FinalCta />
     </main>
+    </PhoneProvider>
   );
 }
