@@ -1469,3 +1469,8 @@ html[data-phone-travel] .np-phone-slot > .phone {
 .np-fab:hover .pdi {
   transform: scale(1.12);
 }
+@media (prefers-reduced-motion: reduce) {
+  .iphone-hint {
+    display: none;
+  }
+}

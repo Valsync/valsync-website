@@ -158,7 +158,7 @@ export default function InteractivePhone({ className, priority = false }: { clas
           />
         ))}
 
-        {!touched && screen === "home" && !reduce && (
+        {!touched && screen === "home" && (
           <span className="iphone-hint" style={{ left: "28.5%", top: "26.2%" }} aria-hidden />
         )}
 
