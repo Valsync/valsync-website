@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import { ArrowRight, Pause, Play } from "lucide-react";
 import { WEB_APP_URL } from "@/lib/companion";
 import { useI18n } from "@/lib/i18n";
-import StoreIcon from "./hud/StoreIcon";
+import PlayDownloadIcon from "./hud/PlayDownloadIcon";
 import InteractivePhone from "./phone/InteractivePhone";
 
 const PLAY_URL = "https://play.google.com/store/apps/details?id=com.valsync.app";
@@ -68,7 +68,7 @@ export default function Hero() {
           <div className="np-hero-copy">
             <div className="np-actions">
               <a className="np-btn" href={PLAY_URL} target="_blank" rel="noreferrer noopener">
-                <StoreIcon store="play" size={18} />
+                <PlayDownloadIcon size={18} />
                 {t("fcta.download")}
               </a>
               <a className="np-link" href={WEB_APP_URL}>

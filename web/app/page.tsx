@@ -1,6 +1,7 @@
 import Hero from "@/components/Hero";
 import { PhoneProvider } from "@/components/phone/PhoneState";
 import TravelingPhone from "@/components/phone/TravelingPhone";
+import FloatingDownload from "@/components/FloatingDownload";
 import Screens from "@/components/Screens";
 import StoreGallery from "@/components/StoreGallery";
 import Faq from "@/components/Faq";
@@ -14,6 +15,7 @@ export default function Home() {
     <PhoneProvider>
     <main id="content">
       <TravelingPhone />
+      <FloatingDownload />
       <Hero />
       <Screens />
       <StoreGallery />

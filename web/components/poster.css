@@ -1364,3 +1364,108 @@ html[data-phone-travel] .np-phone-slot > .phone {
   font-weight: 600;
   letter-spacing: 0.04em;
 }
+
+/* ═══ the carried download button ════════════════════════════════════════ */
+
+.np-fab {
+  position: fixed;
+  z-index: 61;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: var(--np-red);
+  color: #0b151d;
+  text-decoration: none;
+  box-shadow: 0 10px 30px -10px rgb(255 70 85 / 0.6);
+  will-change: transform;
+}
+.np-fab .store-icon {
+  position: relative;
+  z-index: 1;
+  transition: transform 200ms var(--np-ease);
+}
+.np-fab:hover {
+  background: var(--np-ink);
+}
+.np-fab:hover .store-icon {
+  transform: scale(1.12);
+}
+.np-fab:focus-visible {
+  outline: 2px solid var(--np-ink);
+  outline-offset: 3px;
+}
+.np-fab::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: 2px solid var(--np-red);
+  opacity: 0;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .np-fab::after {
+    animation: np-fab-pulse 2.6s ease-out 1.2s infinite;
+  }
+}
+@keyframes np-fab-pulse {
+  0% { transform: scale(1); opacity: 0.7; }
+  70%, 100% { transform: scale(1.6); opacity: 0; }
+}
+.np-fab-label {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding-inline-start: 34px;
+  white-space: nowrap;
+  font-family: var(--font-ui);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  pointer-events: none;
+}
+
+/* On phones the circle docks into a gap opened in the middle of the tab bar. */
+@media (max-width: 760px) {
+  html[data-fab] .mobnav {
+    gap: 0;
+  }
+  html[data-fab] .mobnav::after {
+    content: "";
+    order: 2;
+    flex: 0 0 64px;
+  }
+  html[data-fab] .mobnav .mobnav-btn:nth-child(n + 3) {
+    order: 3;
+  }
+  .np-fab::after {
+    animation: none;
+  }
+}
+
+/* Play mark <-> download arrow flip */
+.pdi {
+  position: relative;
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  overflow: hidden;
+  perspective: 120px;
+}
+.pdi-face {
+  grid-area: 1 / 1;
+  display: grid;
+  place-items: center;
+}
+.pdi svg {
+  display: block;
+}
+.np-fab .pdi {
+  z-index: 1;
+  transition: transform 200ms var(--np-ease);
+}
+.np-fab:hover .pdi {
+  transform: scale(1.12);
+}
