@@ -1,7 +1,8 @@
 "use client";
 import { usePathname } from "next/navigation";
 import { useI18n } from "@/lib/i18n";
-import BracketLabel from "./hud/BracketLabel";
+import SoonBadges from "./hud/SoonBadge";
+import StoreIcon from "./hud/StoreIcon";
 
 const dev = process.env.NODE_ENV === "development";
 const PLAY_URL = "https://play.google.com/store/apps/details?id=com.valsync.app";
@@ -18,16 +19,12 @@ export default function Footer() {
         <div className="footer-top">
           <div className="footer-brand">
             <span className="logo">
-              <span className="pip" aria-hidden />
               <img className="logo-mark" src={`${B}/mr7gmipd-playstore.png`} alt="" />
               VALSYNC
             </span>
             <p className="t-body" style={{ marginTop: 14, maxWidth: "34ch" }}>
               {t("footer.left")}
             </p>
-            <div style={{ marginTop: 18 }}>
-              <BracketLabel tone="cyan">{t("footer.right")}</BracketLabel>
-            </div>
           </div>
 
           <div className="footer-col">
@@ -40,8 +37,10 @@ export default function Footer() {
           <div className="footer-col">
             <h4>Elsewhere</h4>
             <a href={PLAY_URL} target="_blank" rel="noreferrer noopener">
+              <StoreIcon store="play" size={14} />
               Google Play
             </a>
+            <SoonBadges />
             <a href="https://discord.gg/5WHvNtskew" target="_blank" rel="noreferrer noopener">
               Discord
             </a>
@@ -60,6 +59,7 @@ export default function Footer() {
           </p>
           <p className="t-mono">Valorant is a trademark of Riot Games, Inc.</p>
         </div>
+        <span className="footer-word" aria-hidden>VALSYNC</span>
       </div>
     </footer>
   );

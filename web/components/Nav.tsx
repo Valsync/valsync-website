@@ -4,7 +4,7 @@ import { motion, useScroll, useSpring } from "framer-motion";
 import { useI18n } from "@/lib/i18n";
 import { WEB_APP_URL } from "@/lib/companion";
 import LangSwitch from "./LangSwitch";
-import { tapSpring } from "./hud/motion";
+import StoreIcon from "./hud/StoreIcon";
 
 // Dev serves the Next app at :3000 with real routes (/privacy); the static
 // export + root mirror are flat files at the same level, so pages link as
@@ -34,7 +34,6 @@ export default function Nav() {
     <header className="topnav">
       <div className="container topnav-inner">
         <a className="logo" href={`${B}${prefix}#top`}>
-          <span className="pip" aria-hidden />
           {/* Plain img: the static export runs without image optimization. */}
           <img className="logo-mark" src={`${B}/mr7gmipd-playstore.png`} alt="" />
           <span>VALSYNC</span>
@@ -50,41 +49,17 @@ export default function Nav() {
           </div>
           <div className="nav-actions">
             <LangSwitch />
-
-            <a className="btn btn-ghost btn-sm nav-signin-btn" href={WEB_APP_URL}>
+            <a className="nav-text" href={WEB_APP_URL}>
               {t("companion.open")}
             </a>
-
-            <motion.a
-              className="btn btn-ghost btn-sm"
-              href={PLAY_URL}
-              target="_blank"
-              rel="noreferrer noopener"
-              whileTap={{ scale: 0.96 }}
-              transition={tapSpring}
-            >
+            <a className="np-btn np-btn--sm nav-get" href={PLAY_URL} target="_blank" rel="noreferrer noopener">
+              <StoreIcon store="play" size={14} />
               {t("nav.download")}
-            </motion.a>
-            <motion.a
-              className="btn btn-primary btn-sm nav-cta"
-              href={`${B}${prefix}#final`}
-              whileTap={{ scale: 0.96 }}
-              transition={tapSpring}
-            >
-              {t("appGallery.explore")}
-            </motion.a>
-            {/* Narrow bars drop the two long labels above and carry the one
-                action that matters on a phone: install it. */}
-            <motion.a
-              className="btn btn-primary btn-sm nav-cta-sm"
-              href={PLAY_URL}
-              target="_blank"
-              rel="noreferrer noopener"
-              whileTap={{ scale: 0.96 }}
-              transition={tapSpring}
-            >
+            </a>
+            {/* Narrow bars keep the one action that matters on a phone. */}
+            <a className="np-btn np-btn--sm nav-get-sm" href={PLAY_URL} target="_blank" rel="noreferrer noopener">
               {t("nav.get_app")}
-            </motion.a>
+            </a>
           </div>
         </nav>
       </div>

@@ -1,70 +1,40 @@
 "use client";
-import { motion } from "framer-motion";
 import { useI18n } from "@/lib/i18n";
-import Panel from "./hud/Panel";
-import BracketLabel from "./hud/BracketLabel";
-import { riseItem, staggerParent, tapSpring, viewportOnce } from "./hud/motion";
+import SoonBadges from "./hud/SoonBadge";
+import StoreIcon from "./hud/StoreIcon";
+import TwoTone from "./TwoTone";
 
 const PLAY_URL = "https://play.google.com/store/apps/details?id=com.valsync.app";
 
+/** The close: the page's one red field. */
 export default function FinalCta() {
   const { t } = useI18n();
 
   return (
-    <section className="section" id="final">
-      <div className="container">
-        <Panel className="fcta" accent="red" fill="deep" grid scanlines brackets>
-          <div className="fcta-glow" aria-hidden />
+    <section className="np-close" id="final">
+      <div className="np-wrap np-grid">
+        <h2 className="np-display"><TwoTone text={t("appGallery.ctaTitle")} /></h2>
 
-          <motion.div
-            variants={staggerParent(0.09)}
-            initial="hidden"
-            whileInView="show"
-            viewport={viewportOnce}
-            style={{ position: "relative" }}
-          >
-            <motion.div variants={riseItem}>
-              <BracketLabel tone="red">{t("fcta.eyebrow")}</BracketLabel>
-            </motion.div>
-
-            <motion.h2 className="t-display-lg" variants={riseItem} style={{ marginTop: 18 }}>
-              {t("appGallery.ctaTitle")}
-            </motion.h2>
-
-            <motion.p className="t-lead" variants={riseItem}>
-              {t("appGallery.ctaLead")}
-            </motion.p>
-
-            <motion.div variants={riseItem} style={{ marginTop: 34 }}>
-              <a className="btn btn-ghost" href="#app">{t("appGallery.explore")}</a>
-            </motion.div>
-
-            <motion.div className="fcta-actions" variants={riseItem}>
-              <motion.a
-                className="btn btn-primary"
-                href={PLAY_URL}
-                target="_blank"
-                rel="noreferrer noopener"
-                whileHover={{ y: -2 }}
-                whileTap={{ scale: 0.97 }}
-                transition={tapSpring}
-              >
-                {t("fcta.download")}
-              </motion.a>
-              <motion.a
-                className="btn btn-cyan"
-                href="https://liberapay.com/AbdullahElTiby/donate"
-                target="_blank"
-                rel="noreferrer noopener"
-                whileHover={{ y: -2 }}
-                whileTap={{ scale: 0.97 }}
-                transition={tapSpring}
-              >
-                Support development
-              </motion.a>
-            </motion.div>
-          </motion.div>
-        </Panel>
+        <div className="np-close-foot">
+          <p className="np-lead">{t("appGallery.ctaLead")}</p>
+          <div className="np-actions">
+            <a className="np-btn" href={PLAY_URL} target="_blank" rel="noreferrer noopener">
+              <StoreIcon store="play" size={18} />
+              {t("fcta.download")}
+            </a>
+            <a
+              className="np-btn np-btn--ghost"
+              href="https://liberapay.com/AbdullahElTiby/donate"
+              target="_blank"
+              rel="noreferrer noopener"
+            >
+              Support development
+            </a>
+          </div>
+          <div className="np-soon">
+            <SoonBadges />
+          </div>
+        </div>
       </div>
     </section>
   );
