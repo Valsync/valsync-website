@@ -27,7 +27,7 @@ export default function StoreGallery() {
     const el = track.current;
     if (!el) return;
     const card = el.querySelector("li");
-    const w = card ? card.getBoundingClientRect().width + 20 : 320;
+    const w = card ? card.getBoundingClientRect().width : 300;
     const rtl = getComputedStyle(el).direction === "rtl" ? -1 : 1;
     el.scrollBy({ left: dir * w * rtl, behavior: "smooth" });
   };
