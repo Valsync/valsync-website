@@ -26,8 +26,40 @@ body::before {
   background: var(--np-ink);
   color: var(--np-stock);
 }
-html {
-  scrollbar-color: #2a3e4c var(--np-stock);
+/* Scrollbars in the store-art palette: a navy rail with a hairline edge
+   and a slim red thumb that turns bone under the pointer. WebKit/Blink
+   get the drawn version; Firefox, which has no ::-webkit-scrollbar, gets
+   the same colours through scrollbar-color. */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+::-webkit-scrollbar-track {
+  background: #08111a;
+  box-shadow: inset 1px 0 0 rgb(207 221 225 / 0.08);
+}
+::-webkit-scrollbar-thumb {
+  background: #ff4655;
+  border: 3px solid #08111a;
+  border-radius: 0;
+  min-height: 48px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #f7f4ed;
+}
+::-webkit-scrollbar-thumb:active {
+  background: #ff6b77;
+}
+::-webkit-scrollbar-corner {
+  background: #08111a;
+}
+::-webkit-scrollbar-button {
+  display: none;
+}
+@supports not selector(::-webkit-scrollbar) {
+  html {
+    scrollbar-color: #ff4655 #08111a;
+  }
 }
 :focus-visible {
   outline: 2px solid var(--np-ink);
@@ -1204,7 +1236,6 @@ body {
   list-style: none;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
-  scrollbar-width: thin;
   overscroll-behavior-x: contain;
 }
 .np-store-track li {
@@ -1474,5 +1505,19 @@ html[data-phone-travel] .np-phone-slot > .phone {
 @media (prefers-reduced-motion: reduce) {
   .iphone-hint {
     display: none;
+  }
+}
+
+/* The gallery rail gets a thinner bar of the same make. */
+.np-store-track::-webkit-scrollbar {
+  height: 8px;
+}
+.np-store-track::-webkit-scrollbar-thumb {
+  border-width: 2px;
+}
+@supports not selector(::-webkit-scrollbar) {
+  .np-store-track {
+    scrollbar-width: thin;
+    scrollbar-color: #ff4655 #08111a;
   }
 }
