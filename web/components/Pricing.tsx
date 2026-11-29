@@ -21,8 +21,8 @@ export default function Pricing() {
   const { t } = useI18n();
 
   return (
-    <section className="np-section np-price np-slabs" id="pricing">
-      <span className="np-slab np-slab--left" aria-hidden />
+    <section className="np-section np-price" id="pricing">
+      <span className="np-slab-layer" aria-hidden><span className="np-slab np-slab--left" /></span>
       <div className="np-wrap np-grid">
         <p className="np-display np-price-word" aria-hidden>
           {t("pricing.free_price")}

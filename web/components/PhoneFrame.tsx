@@ -1,4 +1,4 @@
-import type { ImgHTMLAttributes } from "react";
+import type { ImgHTMLAttributes, ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
 /**
@@ -12,15 +12,18 @@ import { cn } from "@/lib/utils";
  */
 export default function PhoneFrame({
   className,
+  children,
   ...img
-}: ImgHTMLAttributes<HTMLImageElement> & { className?: string }) {
+}: ImgHTMLAttributes<HTMLImageElement> & { className?: string; children?: ReactNode }) {
   return (
     <div className={cn("phone", className)}>
       <span className="phone-btn phone-btn--power" aria-hidden />
       <span className="phone-btn phone-btn--volume" aria-hidden />
       <div className="phone-screen">
-        {/* eslint-disable-next-line jsx-a11y/alt-text -- alt arrives via props */}
-        <img {...img} />
+        {children ?? (
+          // eslint-disable-next-line jsx-a11y/alt-text -- alt arrives via props
+          <img {...img} />
+        )}
       </div>
       <span className="phone-camera" aria-hidden />
     </div>

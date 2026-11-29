@@ -4,7 +4,7 @@ import { ArrowRight, Pause, Play } from "lucide-react";
 import { WEB_APP_URL } from "@/lib/companion";
 import { useI18n } from "@/lib/i18n";
 import StoreIcon from "./hud/StoreIcon";
-import PhoneFrame from "./PhoneFrame";
+import InteractivePhone from "./phone/InteractivePhone";
 
 const PLAY_URL = "https://play.google.com/store/apps/details?id=com.valsync.app";
 const B = process.env.NEXT_PUBLIC_BASE_PATH;
@@ -61,14 +61,9 @@ export default function Hero() {
               and screen readers only. */}
           <h1 className="sr-only">VALSYNC: the Android companion for VALORANT</h1>
 
-          <PhoneFrame
-            className="np-hero-phone"
-            src={`${B}/img/app-home.webp`}
-            alt={t("appGallery.home.alt")}
-            width="540"
-            height="1200"
-            fetchPriority="high"
-          />
+          <div className="np-hero-phone np-phone-slot" data-phone-slot="hero">
+            <InteractivePhone priority />
+          </div>
 
           <div className="np-hero-copy">
             <div className="np-actions">
