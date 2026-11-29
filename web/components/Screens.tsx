@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useI18n } from "@/lib/i18n";
 import PhoneFrame from "./PhoneFrame";
+import TwoTone from "./TwoTone";
 
 const B = process.env.NEXT_PUBLIC_BASE_PATH;
 const SCREENS = ["home", "career", "mastery", "loadout", "party", "rewards"] as const;
@@ -16,10 +17,11 @@ export default function Screens() {
   const [active, setActive] = useState<(typeof SCREENS)[number]>("home");
 
   return (
-    <section className="np-section" id="app">
+    <section className="np-section np-slabs" id="app">
+      <span className="np-slab np-slab--right" aria-hidden />
       <div className="np-wrap">
         <div className="np-grid np-screens-head">
-          <h2 className="np-display np-h2">{t("appGallery.title")}</h2>
+          <h2 className="np-display np-h2"><TwoTone text={t("appGallery.title")} /></h2>
           <p className="np-lead">{t("appGallery.lead")}</p>
         </div>
 

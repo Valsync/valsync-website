@@ -58,6 +58,7 @@ const COPY = [
   "_next",
   "assets",
   "img",
+  "video",
 ];
 
 // Diagnostic junk dragged into the mirror by older syncs (scraper dumps of

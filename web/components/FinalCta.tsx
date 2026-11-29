@@ -2,6 +2,7 @@
 import { useI18n } from "@/lib/i18n";
 import SoonBadges from "./hud/SoonBadge";
 import StoreIcon from "./hud/StoreIcon";
+import TwoTone from "./TwoTone";
 
 const PLAY_URL = "https://play.google.com/store/apps/details?id=com.valsync.app";
 
@@ -12,7 +13,7 @@ export default function FinalCta() {
   return (
     <section className="np-close" id="final">
       <div className="np-wrap np-grid">
-        <h2 className="np-display">{t("appGallery.ctaTitle")}</h2>
+        <h2 className="np-display"><TwoTone text={t("appGallery.ctaTitle")} /></h2>
 
         <div className="np-close-foot">
           <p className="np-lead">{t("appGallery.ctaLead")}</p>

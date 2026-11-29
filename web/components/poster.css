@@ -27,7 +27,7 @@ body::before {
   color: var(--np-stock);
 }
 html {
-  scrollbar-color: #3a3936 var(--np-stock);
+  scrollbar-color: #2a3e4c var(--np-stock);
 }
 :focus-visible {
   outline: 2px solid var(--np-ink);
@@ -94,7 +94,7 @@ html {
 
 .np-btn {
   --b-bg: var(--np-red);
-  --b-fg: #0b0b0c;
+  --b-fg: #0b151d;
   --b-edge: var(--np-red);
   display: inline-flex;
   align-items: center;
@@ -134,7 +134,7 @@ html {
 }
 .np-btn--ghost:hover {
   --b-bg: var(--np-ink);
-  --b-fg: #0b0b0c;
+  --b-fg: #0b151d;
 }
 .np-btn--sm {
   min-height: 40px;
@@ -348,6 +348,54 @@ html {
   padding-top: clamp(20px, 2.6vw, 40px);
   overflow: hidden;
 }
+/* The trailer runs behind the first poster, pushed down to a dim ground so
+   the bone type always wins: darkest on the reading side, lifting a little
+   toward the phone, fading into the stock at the bottom. */
+.np-hero-video {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.np-hero-video video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(0.85);
+}
+.np-hero-video::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to bottom, rgb(11 21 29 / 0) 55%, var(--np-stock) 100%),
+    linear-gradient(90deg, rgb(11 21 29 / 0.86) 0%, rgb(11 21 29 / 0.72) 50%, rgb(11 21 29 / 0.55) 100%);
+}
+.np-hero > .np-wrap {
+  position: relative;
+  z-index: 1;
+}
+.np-video-toggle {
+  position: absolute;
+  z-index: 2;
+  top: 14px;
+  inset-inline-end: var(--gutter);
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--rule-strong);
+  background: rgb(11 21 29 / 0.6);
+  color: var(--np-ink);
+  cursor: pointer;
+  transition: background-color 180ms var(--np-ease), color 180ms var(--np-ease);
+}
+.np-video-toggle:hover {
+  background: var(--np-ink);
+  color: #0b151d;
+}
+
 .np-hero .np-wrap {
   display: flex;
   flex: 1;
@@ -461,6 +509,7 @@ html {
     font-size: clamp(3.5rem, 21vw, 6rem);
   }
   .np-hero-copy {
+    grid-column: 1 / -1;
     grid-row: 2;
     padding-top: 22px;
   }
@@ -473,13 +522,16 @@ html {
   }
   .np-actions .np-btn {
     width: 100%;
+    white-space: normal;
+    text-align: center;
+    padding-block: 10px;
   }
 }
 
 /* The floating tab bar, set in the poster's stock. */
 @media (max-width: 760px) {
   .mobnav {
-    background: rgb(11 11 12 / 0.96);
+    background: rgb(11 21 29 / 0.96);
     border: 1px solid var(--rule-strong);
     border-radius: 0;
     backdrop-filter: none;
@@ -534,7 +586,7 @@ html {
   font-weight: 800;
   line-height: 0.95;
   text-transform: uppercase;
-  color: #4a4844;
+  color: #3b5260;
   cursor: pointer;
   transition: color 220ms var(--np-ease);
 }
@@ -757,16 +809,16 @@ html {
 
 .np-close {
   background: var(--np-red);
-  color: #0b0b0c;
+  color: #0b151d;
   padding-block: clamp(88px, 11vw, 160px);
 }
 .np-close ::selection {
-  background: #0b0b0c;
+  background: #0b151d;
   color: var(--np-red);
 }
 .np-close .np-display {
   grid-column: 1 / 11;
-  color: #0b0b0c;
+  color: #0b151d;
   font-size: clamp(3.5rem, 9.6vw, 9.5rem);
 }
 .np-close-foot {
@@ -777,7 +829,7 @@ html {
   align-items: end;
   margin-top: clamp(40px, 5vw, 72px);
   padding-top: 24px;
-  border-top: 1px solid rgb(11 11 12 / 0.35);
+  border-top: 1px solid rgb(11 21 29 / 0.35);
 }
 .np-close .np-lead {
   grid-column: 1 / 6;
@@ -788,24 +840,24 @@ html {
   justify-content: flex-end;
 }
 .np-close .np-btn {
-  --b-bg: #0b0b0c;
+  --b-bg: #0b151d;
   --b-fg: var(--np-ink);
-  --b-edge: #0b0b0c;
+  --b-edge: #0b151d;
 }
 .np-close .np-btn:hover {
   --b-bg: var(--np-ink);
-  --b-fg: #0b0b0c;
+  --b-fg: #0b151d;
   --b-edge: var(--np-ink);
 }
 .np-close .np-btn--ghost {
   --b-bg: transparent;
-  --b-fg: #0b0b0c;
-  --b-edge: #0b0b0c;
+  --b-fg: #0b151d;
+  --b-edge: #0b151d;
 }
 .np-close .np-btn--ghost:hover {
-  --b-bg: #0b0b0c;
+  --b-bg: #0b151d;
   --b-fg: var(--np-ink);
-  --b-edge: #0b0b0c;
+  --b-edge: #0b151d;
 }
 .np-close .np-soon {
   grid-column: 7 / -1;
@@ -815,10 +867,10 @@ html {
 .np-close .np-soon .soon-badge,
 .np-close .np-soon .soon-badge-tag {
   color: #2a0e11;
-  border-color: rgb(11 11 12 / 0.35);
+  border-color: rgb(11 21 29 / 0.35);
 }
 .np-close :focus-visible {
-  outline-color: #0b0b0c;
+  outline-color: #0b151d;
 }
 @media (max-width: 860px) {
   .np-close .np-display,
@@ -968,4 +1020,242 @@ html {
   font-size: 0.875rem;
   letter-spacing: 0.02em;
   color: var(--np-faint);
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   Store-art layer: the Google Play listing look carried onto the site.
+   Navy ground, teal contour maps, red diagonal slabs, red diamond markers,
+   the spaced VALSYNC mark and the two-tone headline (bone, then red).
+   ═══════════════════════════════════════════════════════════════════════ */
+
+body {
+  background: linear-gradient(180deg, #0b151d 0%, #101e29 100%) fixed;
+}
+
+/* two-tone headline */
+.np-tt-a,
+.np-tt-b {
+  display: block;
+}
+.np-tt-b {
+  color: var(--np-red);
+}
+.np-close .np-tt-b {
+  color: var(--np-ink);
+}
+
+/* spaced wordmark with its red bar */
+.np-mark {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.5rem, 2.2vw, 2rem);
+  letter-spacing: 0.14em;
+  padding-inline-start: 0.14em;
+  line-height: 1;
+  color: var(--np-ink);
+}
+.np-mark::after {
+  content: "";
+  width: 2.2em;
+  height: 4px;
+  background: var(--np-red);
+}
+.np-sub {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-weight: 600;
+  font-size: clamp(1.25rem, 1.8vw, 1.75rem);
+  letter-spacing: 0.02em;
+  color: var(--np-mute);
+}
+
+/* contour-map ground, lifted straight from the listing art */
+.np-topo {
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* diamond markers on a hairline, top corners of a section */
+.np-section::before,
+.np-section::after {
+  content: "";
+  position: absolute;
+  top: 34px;
+  width: 92px;
+  height: 18px;
+  pointer-events: none;
+  background:
+    linear-gradient(var(--rule-strong), var(--rule-strong)) 0 50% / 64px 2px no-repeat;
+}
+.np-section::before {
+  left: 0;
+  background:
+    linear-gradient(rgb(207 221 225 / 0.35), rgb(207 221 225 / 0.35)) right 26px top 50% / 54px 2px no-repeat;
+}
+.np-section::after {
+  right: 0;
+  background: linear-gradient(rgb(207 221 225 / 0.35), rgb(207 221 225 / 0.35)) left 26px top 50% / 54px 2px no-repeat;
+}
+.np-section > .np-wrap::before,
+.np-section > .np-wrap::after {
+  content: "";
+  position: absolute;
+  top: 34px;
+  width: 13px;
+  height: 13px;
+  border: 2px solid var(--np-red);
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+.np-section > .np-wrap::before {
+  left: 6px;
+}
+.np-section > .np-wrap::after {
+  right: 6px;
+}
+.np-section > .np-wrap {
+  position: static;
+}
+
+/* red diagonal slabs on the section edges */
+.np-slabs {
+  position: relative;
+  overflow: clip;
+}
+.np-slab {
+  position: absolute;
+  width: clamp(70px, 9vw, 150px);
+  height: clamp(260px, 30vw, 460px);
+  background: linear-gradient(90deg, #ff4655, #e8303f);
+  pointer-events: none;
+}
+.np-slab--left {
+  left: 0;
+  bottom: 8%;
+  clip-path: polygon(0 18%, 100% 44%, 100% 78%, 0 52%);
+}
+.np-slab--right {
+  right: 0;
+  top: 22%;
+  clip-path: polygon(0 48%, 100% 22%, 100% 56%, 0 82%);
+}
+
+/* hero: the trailer leads, only the actions sit over it */
+.np-hero-stage {
+  grid-template-rows: 1fr;
+  align-items: end;
+}
+.np-hero-phone {
+  grid-row: 1;
+  align-self: center;
+}
+.np-hero-copy {
+  grid-row: 1;
+  align-self: end;
+  padding-bottom: 36px;
+}
+.np-hero-video::after {
+  background:
+    linear-gradient(to bottom, rgb(11 21 29 / 0.25) 0%, rgb(11 21 29 / 0) 30%, rgb(11 21 29 / 0) 60%, var(--np-stock) 100%),
+    linear-gradient(90deg, rgb(11 21 29 / 0.5) 0%, rgb(11 21 29 / 0.3) 55%, rgb(11 21 29 / 0.45) 100%);
+}
+@media (max-width: 640px) {
+  .np-hero-stage {
+    grid-template-rows: auto auto;
+  }
+  .np-hero-copy {
+    grid-row: 1;
+    padding-top: 46vh;
+    padding-bottom: 20px;
+  }
+  .np-hero-phone {
+    grid-row: 2;
+  }
+}
+
+/* store gallery */
+.np-store-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  text-align: center;
+  margin-bottom: clamp(40px, 5vw, 64px);
+}
+.np-store-head .np-h2 {
+  margin-top: 14px;
+}
+.np-store-head .np-label {
+  letter-spacing: 0.16em;
+  color: rgb(247 244 237 / 0.5);
+}
+.np-store-track {
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0 0 8px;
+  list-style: none;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+  overscroll-behavior-x: contain;
+}
+.np-store-track li {
+  flex: 0 0 clamp(220px, 22vw, 300px);
+  scroll-snap-align: start;
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  background: #0b151d;
+}
+.np-store-track img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 400ms var(--np-ease);
+}
+.np-store-track li:hover img {
+  transform: scale(1.03);
+}
+.np-store-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 24px;
+}
+.np-store-controls button {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border: 1px solid var(--rule-strong);
+  background: transparent;
+  color: var(--np-ink);
+  cursor: pointer;
+  transition: background-color 180ms var(--np-ease), color 180ms var(--np-ease);
+}
+.np-store-controls button:hover {
+  background: var(--np-ink);
+  color: #0b151d;
+}
+.np-store-controls .np-btn {
+  margin-inline-start: auto;
+}
+@media (max-width: 640px) {
+  .np-store-controls .np-btn {
+    margin-inline-start: 0;
+    flex: 1;
+  }
+  .np-section::before,
+  .np-section::after,
+  .np-section > .np-wrap::before,
+  .np-section > .np-wrap::after {
+    display: none;
+  }
 }

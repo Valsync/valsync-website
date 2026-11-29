@@ -21,14 +21,15 @@ export default function Pricing() {
   const { t } = useI18n();
 
   return (
-    <section className="np-section np-price" id="pricing">
+    <section className="np-section np-price np-slabs" id="pricing">
+      <span className="np-slab np-slab--left" aria-hidden />
       <div className="np-wrap np-grid">
         <p className="np-display np-price-word" aria-hidden>
           {t("pricing.free_price")}
         </p>
 
         <div className="np-price-body">
-          <h2 className="np-display">{t("pricing.free_price")} on Android.</h2>
+          <h2 className="np-display"><span className="np-tt-a">{t("pricing.free_price")}</span> <span className="np-tt-b">on Android.</span></h2>
           <p className="np-lead">
             The Android app has a free tier with ads and an optional Premium subscription.
           </p>

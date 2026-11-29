@@ -1,5 +1,6 @@
 import Hero from "@/components/Hero";
 import Screens from "@/components/Screens";
+import StoreGallery from "@/components/StoreGallery";
 import Faq from "@/components/Faq";
 import Pricing from "@/components/Pricing";
 import FinalCta from "@/components/FinalCta";
@@ -11,6 +12,7 @@ export default function Home() {
     <main id="content">
       <Hero />
       <Screens />
+      <StoreGallery />
       <Faq />
       <Pricing />
       <FinalCta />

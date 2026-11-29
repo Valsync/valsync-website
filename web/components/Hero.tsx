@@ -1,5 +1,6 @@
 "use client";
-import { ArrowRight } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
+import { ArrowRight, Pause, Play } from "lucide-react";
 import { WEB_APP_URL } from "@/lib/companion";
 import { useI18n } from "@/lib/i18n";
 import StoreIcon from "./hud/StoreIcon";
@@ -14,16 +15,51 @@ const B = process.env.NEXT_PUBLIC_BASE_PATH;
  */
 export default function Hero() {
   const { t } = useI18n();
+  const video = useRef<HTMLVideoElement>(null);
+  const [playing, setPlaying] = useState(false);
+
+  // The trailer runs only when the visitor hasn't asked for less motion or
+  // less data; otherwise the poster frame stays as a still background.
+  useEffect(() => {
+    const v = video.current;
+    if (!v) return;
+    const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const saveData = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
+    if (calm || saveData) return;
+    v.play().then(() => setPlaying(true)).catch(() => setPlaying(false));
+  }, []);
+
+  const toggle = () => {
+    const v = video.current;
+    if (!v) return;
+    if (v.paused) v.play().then(() => setPlaying(true)).catch(() => {});
+    else {
+      v.pause();
+      setPlaying(false);
+    }
+  };
 
   return (
     <section className="np-hero" id="top">
+      <div className="np-hero-video" aria-hidden>
+        <video ref={video} muted loop playsInline preload="metadata" poster={`${B}/video/hero-trailer-poster.jpg`}>
+          <source src={`${B}/video/hero-trailer.webm`} type="video/webm" />
+          <source src={`${B}/video/hero-trailer.mp4`} type="video/mp4" />
+        </video>
+      </div>
+      <button
+        type="button"
+        className="np-video-toggle"
+        onClick={toggle}
+        aria-label={playing ? "Pause background video" : "Play background video"}
+      >
+        {playing ? <Pause size={16} strokeWidth={2.25} aria-hidden /> : <Play size={16} strokeWidth={2.25} aria-hidden />}
+      </button>
       <div className="np-wrap">
         <div className="np-grid np-hero-stage">
-          <h1 className="np-display np-hero-title">
-            <span><span>Your</span></span>
-            <span><span>Valorant,</span></span>
-            <span><span>decoded.</span></span>
-          </h1>
+          {/* The trailer carries the hero; the headline stays for search engines
+              and screen readers only. */}
+          <h1 className="sr-only">VALSYNC: the Android companion for VALORANT</h1>
 
           <PhoneFrame
             className="np-hero-phone"
@@ -35,11 +71,6 @@ export default function Hero() {
           />
 
           <div className="np-hero-copy">
-            <p className="np-lead">
-              <strong>The Android companion for VALORANT.</strong> Your rank, form and
-              progress, your matches, your agent pool and your party, in one app you
-              sign in to with Riot.
-            </p>
             <div className="np-actions">
               <a className="np-btn" href={PLAY_URL} target="_blank" rel="noreferrer noopener">
                 <StoreIcon store="play" size={18} />

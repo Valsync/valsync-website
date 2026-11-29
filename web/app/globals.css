@@ -46,18 +46,18 @@
 
 :root {
   /* ── surface hierarchy (Color.kt: defaultTacticalDark) ─────────────────── */
-  --bg: #0b0b0c;            /* surfaceDim / background */
-  --bg-deep: #070708;       /* surfaceContainerLowest — the obscure panel */
-  --surf-low: #111113;      /* surfaceContainerLow */
-  --surf: #161618;          /* surfaceContainer */
-  --surf-high: #1e1e21;     /* surfaceContainerHigh */
-  --surf-highest: #26262a;  /* surfaceContainerHighest */
-  --surf-bright: #2e2e33;   /* surfaceBright */
+  --bg: #0b151d;            /* surfaceDim / background */
+  --bg-deep: #08111a;       /* surfaceContainerLowest — the obscure panel */
+  --surf-low: #0f1c26;      /* surfaceContainerLow */
+  --surf: #12212c;          /* surfaceContainer */
+  --surf-high: #182a37;     /* surfaceContainerHigh */
+  --surf-highest: #1f3343;  /* surfaceContainerHighest */
+  --surf-bright: #263c4d;   /* surfaceBright */
 
   /* ── content ───────────────────────────────────────────────────────────── */
-  --fg: #ece8e1;            /* onSurface */
-  --fg-dim: #bdb8ae;        /* onSurfaceVariant — warm, not grey */
-  --fg-faint: #8d8981;      /* monoFaint — dim mono labels */
+  --fg: #f7f4ed;            /* onSurface */
+  --fg-dim: #cfdde1;        /* onSurfaceVariant — warm, not grey */
+  --fg-faint: #8fa3ab;      /* monoFaint — dim mono labels */
 
   /* ── signals ───────────────────────────────────────────────────────────── */
   --red: #ff4655;           /* primaryContainer — Valorant red */
@@ -68,9 +68,9 @@
   --gold-soft: #ffe083;     /* tertiaryFixed */
 
   /* ── chrome (ValTelemetry.kt) ──────────────────────────────────────────── */
-  --outline: #6f6b65;
-  --rule: rgb(236 232 225 / 0.14);
-  --rule-strong: rgb(236 232 225 / 0.34);
+  --outline: #5d7380;
+  --rule: rgb(207 221 225 / 0.14);
+  --rule-strong: rgb(207 221 225 / 0.32);
   --grid: transparent;
   --scanline: rgb(255 255 255 / 0.025);
   --bevel: rgb(255 255 255 / 0.10);

@@ -2,14 +2,14 @@
 name: VALSYNC Website
 description: Night Poster. Each section is a poster on black stock with one real app screen as its plate.
 colors:
-  stock: "#0B0B0C"
-  stock-deep: "#070708"
-  surface: "#161618"
-  surface-high: "#1E1E21"
-  bone: "#ECE8E1"
-  bone-dim: "#BDB8AE"
-  bone-faint: "#8D8981"
-  index-off: "#4A4844"
+  stock: "#0B151D"
+  stock-deep: "#08111A"
+  surface: "#12212C"
+  surface-high: "#182A37"
+  bone: "#F7F4ED"
+  bone-dim: "#CFDDE1"
+  bone-faint: "#8FA3AB"
+  index-off: "#3B5260"
   signal-red: "#FF4655"
   signal-red-hover: "#FF6B77"
   rule: "rgb(236 232 225 / 0.14)"
@@ -114,3 +114,7 @@ One authored entrance: when the loader leaves, the hero title lines rise out of 
 - No eyebrow labels over headings, no numbered section markers, no cards as page structure.
 - Real app screens only; no mock dashboards or drawn devices.
 - Focus ring: 2px bone outline, 3px offset (black on the red field).
+
+## 8. Store-art layer (Nov 2026)
+
+The site now wears the Google Play listing art (`VALSYNC/store-listing/2026-11-panorama`): navy ground `#0B151D` to `#101E29`, faint teal contour maps (`web/public/img/bg-topo.svg`, cut from the panorama source), red diagonal slabs on section edges, red diamond markers on hairlines at section corners, the spaced VALSYNC mark with a red bar, and two-tone headlines: first line bone, second line red (`web/components/TwoTone.tsx`; on the red close the second line is bone). The hero has no visible headline: the muted trailer (`web/public/video/hero-trailer.*`) leads, with a pause button, a still poster under reduced motion or Save-Data, and only the Google Play button and web app link over it. The store gallery section shows the eight listing images in a scroll-snap rail.

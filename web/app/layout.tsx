@@ -88,7 +88,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#0B0B0C",
+  themeColor: "#0B151D",
 };
 
 // Mirrors the visible FAQ (components/Faq.tsx renders faq.q1..q6 from en.json),

@@ -18,7 +18,7 @@ export default function Faq() {
   return (
     <section className="np-section" id="faq">
       <div className="np-wrap np-grid">
-        <h2 className="np-display np-h2 np-faq-title">Questions before you install.</h2>
+        <h2 className="np-display np-h2 np-faq-title"><span className="np-tt-a">Questions before</span> <span className="np-tt-b">you install.</span></h2>
 
         <div className="np-faq-list">
           {QUESTIONS.map(([q, a], i) => {
