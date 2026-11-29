@@ -26,7 +26,27 @@ export default function Hero() {
     const calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const saveData = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
     if (calm || saveData) return;
-    v.play().then(() => setPlaying(true)).catch(() => setPlaying(false));
+    const start = () => {
+      v.currentTime = 0;
+      v.play().then(() => setPlaying(true)).catch(() => setPlaying(false));
+    };
+    // Roll the trailer from its first frame the moment the loader glitches
+    // out, so the first title card lands as the loader breaks apart.
+    const loader = document.getElementById("auth-loader");
+    const gone = (el: HTMLElement) => el.classList.contains("is-leaving") || el.style.display === "none";
+    if (!loader || gone(loader)) {
+      start();
+      return;
+    }
+    v.load();
+    const mo = new MutationObserver(() => {
+      if (gone(loader)) {
+        mo.disconnect();
+        start();
+      }
+    });
+    mo.observe(loader, { attributes: true, attributeFilter: ["class", "style"] });
+    return () => mo.disconnect();
   }, []);
 
   const toggle = () => {
