@@ -46,32 +46,32 @@
 
 :root {
   /* ── surface hierarchy (Color.kt: defaultTacticalDark) ─────────────────── */
-  --bg: #0a141e;            /* surfaceDim / background */
-  --bg-deep: #050f19;       /* surfaceContainerLowest — the obscure panel */
-  --surf-low: #121c27;      /* surfaceContainerLow */
-  --surf: #17202b;          /* surfaceContainer */
-  --surf-high: #212b35;     /* surfaceContainerHigh */
-  --surf-highest: #2c3641;  /* surfaceContainerHighest */
-  --surf-bright: #303a45;   /* surfaceBright */
+  --bg: #0b0b0c;            /* surfaceDim / background */
+  --bg-deep: #070708;       /* surfaceContainerLowest — the obscure panel */
+  --surf-low: #111113;      /* surfaceContainerLow */
+  --surf: #161618;          /* surfaceContainer */
+  --surf-high: #1e1e21;     /* surfaceContainerHigh */
+  --surf-highest: #26262a;  /* surfaceContainerHighest */
+  --surf-bright: #2e2e33;   /* surfaceBright */
 
   /* ── content ───────────────────────────────────────────────────────────── */
-  --fg: #d9e3f2;            /* onSurface */
-  --fg-dim: #e4bdbc;        /* onSurfaceVariant — warm, not grey */
-  --fg-faint: #6f7c8c;      /* monoFaint — dim mono labels */
+  --fg: #ece8e1;            /* onSurface */
+  --fg-dim: #bdb8ae;        /* onSurfaceVariant — warm, not grey */
+  --fg-faint: #8d8981;      /* monoFaint — dim mono labels */
 
   /* ── signals ───────────────────────────────────────────────────────────── */
-  --red: #ff525d;           /* primaryContainer — Valorant red */
-  --red-glow: #ffb3b2;      /* primary — pale pink text accent */
+  --red: #ff4655;           /* primaryContainer — Valorant red */
+  --red-glow: #ff6b77;      /* primary — pale pink text accent */
   --cyan: #00eab8;          /* secondaryContainer */
   --cyan-bright: #37fecb;   /* secondaryFixed — tactical green */
   --gold: #eac33d;          /* tertiary */
   --gold-soft: #ffe083;     /* tertiaryFixed */
 
   /* ── chrome (ValTelemetry.kt) ──────────────────────────────────────────── */
-  --outline: #ab8887;
-  --rule: rgb(171 136 135 / 0.20);
-  --rule-strong: rgb(171 136 135 / 0.42);
-  --grid: rgb(171 136 135 / 0.07);
+  --outline: #6f6b65;
+  --rule: rgb(236 232 225 / 0.14);
+  --rule-strong: rgb(236 232 225 / 0.34);
+  --grid: transparent;
   --scanline: rgb(255 255 255 / 0.025);
   --bevel: rgb(255 255 255 / 0.10);
   --bevel-shadow: rgb(0 0 0 / 0.45);

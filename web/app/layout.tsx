@@ -10,6 +10,7 @@ import Footer from "@/components/Footer";
 import BackToTop from "@/components/BackToTop";
 import GlowProvider from "@/components/GlowProvider";
 import "./globals.css";
+import "@/components/poster.css";
 
 // The same fonts bundled by the Android app, self-hosted for reproducible builds.
 const bigShoulders = localFont({
@@ -87,7 +88,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#0A141E",
+  themeColor: "#0B0B0C",
 };
 
 // Mirrors the visible FAQ (components/Faq.tsx renders faq.q1..q6 from en.json),

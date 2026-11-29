@@ -1,10 +1,8 @@
 "use client";
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import SectionHead from "./hud/SectionHead";
 import { easeOut } from "./hud/motion";
 
-const IDS = ["1", "2", "3", "4", "5", "6"] as const;
 const QUESTIONS = [
   ["Do I need a Riot account?", "Public reference content and this prototype need no account. Personal stats, loadout, party, social and Premier features require Riot sign-in in the Android app."],
   ["Which platforms does Valsync support?", "Valsync is an Android app. This website provides product information and an illustrative reviewer walkthrough."],
@@ -15,45 +13,41 @@ const QUESTIONS = [
 ] as const;
 
 export default function Faq() {
-  const [open, setOpen] = useState<string | null>("1");
+  const [open, setOpen] = useState<number | null>(0);
 
   return (
-    <section className="section" id="faq">
-      <div className="container">
-        <SectionHead
-          eyebrow="FAQ"
-          title="Questions before you install."
-          note="Six questions we get asked before every install."
-        />
+    <section className="np-section" id="faq">
+      <div className="np-wrap np-grid">
+        <h2 className="np-display np-h2 np-faq-title">Questions before you install.</h2>
 
-        <div className="faq-list">
-          {IDS.map((id) => {
-            const isOpen = open === id;
+        <div className="np-faq-list">
+          {QUESTIONS.map(([q, a], i) => {
+            const isOpen = open === i;
             return (
-              <div className="faq-item" key={id}>
-                <h3 style={{ margin: 0 }}>
+              <div className="np-faq-item" key={q}>
+                <h3>
                   <button
-                    className="faq-q"
+                    className="np-faq-q"
                     aria-expanded={isOpen}
-                    aria-controls={`faq-a-${id}`}
-                    onClick={() => setOpen(isOpen ? null : id)}
+                    aria-controls={`faq-a-${i}`}
+                    onClick={() => setOpen(isOpen ? null : i)}
                   >
-                    <span>{QUESTIONS[Number(id) - 1][0]}</span>
-                    <span className="faq-sign" aria-hidden />
+                    <span>{q}</span>
+                    <span className="np-faq-sign" aria-hidden />
                   </button>
                 </h3>
                 <AnimatePresence initial={false}>
                   {isOpen && (
                     <motion.div
-                      className="faq-a"
-                      id={`faq-a-${id}`}
+                      className="np-faq-a"
+                      id={`faq-a-${i}`}
                       role="region"
                       initial={{ height: 0, opacity: 0 }}
                       animate={{ height: "auto", opacity: 1 }}
                       exit={{ height: 0, opacity: 0 }}
                       transition={{ duration: 0.34, ease: easeOut }}
                     >
-                      <p>{QUESTIONS[Number(id) - 1][1]}</p>
+                      <p>{a}</p>
                     </motion.div>
                   )}
                 </AnimatePresence>
