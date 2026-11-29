@@ -1198,7 +1198,7 @@ body {
 }
 .np-store-track {
   display: flex;
-  gap: 20px;
+  gap: 0;
   margin: 0;
   padding: 0 0 8px;
   list-style: none;
@@ -1212,8 +1212,12 @@ body {
   scroll-snap-align: start;
   aspect-ratio: 9 / 16;
   overflow: hidden;
-  border: 1px solid var(--rule);
   background: #0b151d;
+}
+/* The listing art is one panorama cut into eight: shown edge to edge, with
+   a single frame around the whole strip rather than around each card. */
+.np-store-track {
+  border-block: 1px solid var(--rule);
 }
 .np-store-track img {
   display: block;
@@ -1222,9 +1226,7 @@ body {
   object-fit: cover;
   transition: transform 400ms var(--np-ease);
 }
-.np-store-track li:hover img {
-  transform: scale(1.03);
-}
+
 .np-store-controls {
   display: flex;
   align-items: center;
