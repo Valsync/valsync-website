@@ -9,6 +9,7 @@ import GazaBanner from "@/components/GazaBanner";
 import Footer from "@/components/Footer";
 import BackToTop from "@/components/BackToTop";
 import GlowProvider from "@/components/GlowProvider";
+import VisitCounter from "@/components/VisitCounter";
 import "./globals.css";
 import "@/components/poster.css";
 
@@ -221,6 +222,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               {children}
               <Footer />
               <BackToTop />
+              <VisitCounter />
             </ThemeProvider>
           </GlowProvider>
         </I18nProvider>
