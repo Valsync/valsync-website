@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: SITE_URL.slice(0, -1), lastModified, changeFrequency: "weekly", priority: 1 },
     { url: `${SITE_URL}aim.html`, lastModified, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${SITE_URL}pc.html`, lastModified, changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE_URL}mobile.html`, lastModified, changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE_URL}privacy.html`, lastModified, changeFrequency: "yearly", priority: 0.3 },
     { url: `${SITE_URL}delete-account.html`, lastModified, changeFrequency: "yearly", priority: 0.3 },
