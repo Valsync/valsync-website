@@ -71,7 +71,8 @@
     "mob_faq": "FAQ",
     "get_app": "Get app",
     "my_stats": "My stats",
-    "aim": "Aim Trainer"
+    "aim": "Aim Trainer",
+    "pc": "ValSync PC"
   },
   "hero": {
     "word1": "Track",
@@ -797,5 +798,17 @@
     "soon": "Soon",
     "apple": "App Store",
     "huawei": "Huawei AppGallery"
+  },
+  "pc": {
+    "title": "ValSync PC for Windows and Linux.",
+    "lead": "Your rank, matches and round timelines on your computer. Sign in with Riot once and stay signed in. No Riot Client needed.",
+    "requires": "ValSync PC is included with VALSYNC Premium+. It opens after you sign in with the Google account that has Premium+.",
+    "windows": "Download for Windows",
+    "linux": "Download for Debian / Ubuntu",
+    "version": "Version 1.4.0 · Windows 10/11 x64 · Debian/Ubuntu x86-64",
+    "step1": "Get Premium+ in the VALSYNC Android app: Settings → Premium.",
+    "step2": "Install ValSync PC and sign in with the same Google account.",
+    "step3": "Click Sign in with Riot and choose Stay signed in.",
+    "get_premium_plus": "Get Premium+ on Google Play"
   }
 }
