@@ -1,8 +1,10 @@
 "use client";
 import { useI18n } from "@/lib/i18n";
 import TwoTone from "./TwoTone";
+import { LinuxIcon, WindowsIcon } from "./OsIcons";
 
-const RELEASE = "https://github.com/Valsync/valsync-website/releases/download/valsync-pc-1.4.0";
+// Hosted on the Oracle VM: /opt/valsync-downloads, behind its Caddy.
+const RELEASE = "https://valsync.92-5-5-179.sslip.io/downloads/pc";
 const WINDOWS_URL = `${RELEASE}/ValSync-PC-1.4.0-Windows-x64.zip`;
 const LINUX_URL = `${RELEASE}/valsync-pc_1.4.0_amd64.deb`;
 const PLAY_URL = "https://play.google.com/store/apps/details?id=com.valsync.app";
@@ -19,8 +21,8 @@ export default function PcDownload() {
         <p className="np-lead">{t("pc.lead")}</p>
         <p className="np-lead"><strong>{t("pc.requires")}</strong></p>
         <div className="np-actions">
-          <a className="np-btn" href={WINDOWS_URL}>{t("pc.windows")}</a>
-          <a className="np-btn np-btn--ghost" href={LINUX_URL}>{t("pc.linux")}</a>
+          <a className="np-btn" href={WINDOWS_URL}><WindowsIcon />{t("pc.windows")}</a>
+          <a className="np-btn np-btn--ghost" href={LINUX_URL}><LinuxIcon />{t("pc.linux")}</a>
         </div>
         <p className="np-lead" style={{ opacity: 0.7 }}>{t("pc.version")}</p>
         <ol className="np-lead" style={{ paddingInlineStart: "1.25rem", display: "grid", gap: "0.5rem" }}>
