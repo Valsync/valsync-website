@@ -3,10 +3,11 @@ import { useI18n } from "@/lib/i18n";
 import TwoTone from "./TwoTone";
 import { LinuxIcon, WindowsIcon } from "./OsIcons";
 
-// Hosted on the Oracle VM: /opt/valsync-downloads, behind its Caddy.
-const RELEASE = "https://valsync.92-5-5-179.sslip.io/downloads/pc";
-const WINDOWS_URL = `${RELEASE}/ValSync-PC-1.4.0-Windows-x64.zip`;
-const LINUX_URL = `${RELEASE}/valsync-pc_1.4.0_amd64.deb`;
+// The tier service on the Oracle VM counts the download and redirects to the newest
+// published release (valsync-pc/scripts/publish.mjs), so a PC release needs no site deploy.
+const TIER = "https://valsync.92-5-5-179.sslip.io";
+const WINDOWS_URL = `${TIER}/dl/pc/windows`;
+const LINUX_URL = `${TIER}/dl/pc/linux`;
 const PLAY_URL = "https://play.google.com/store/apps/details?id=com.valsync.app";
 
 /** ValSync PC downloads. The app itself checks for Premium+; this page says so up front. */

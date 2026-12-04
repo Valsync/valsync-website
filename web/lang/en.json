@@ -802,10 +802,10 @@
   "pc": {
     "title": "ValSync PC for Windows and Linux.",
     "lead": "Your rank, matches and round timelines on your computer. Sign in with Riot once and stay signed in. No Riot Client needed.",
-    "requires": "ValSync PC is included with VALSYNC Premium+. It opens after you sign in with the Google account that has Premium+.",
+    "requires": "ValSync PC is included with VALSYNC Premium+ and the Lifetime plan. It opens after you sign in with the Google account that has your plan.",
     "windows": "Download for Windows",
     "linux": "Download for Debian / Ubuntu",
-    "version": "Version 1.4.0 · Windows 10/11 x64 · Debian/Ubuntu x86-64",
+    "version": "Always the newest version · Windows 10/11 x64 · Debian/Ubuntu x86-64 · Updates install from inside the app",
     "step1": "Get Premium+ in the VALSYNC Android app: Settings → Premium.",
     "step2": "Install ValSync PC and sign in with the same Google account.",
     "step3": "Click Sign in with Riot and choose Stay signed in.",
