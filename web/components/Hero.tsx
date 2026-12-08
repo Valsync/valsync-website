@@ -27,7 +27,7 @@ export default function Hero() {
     const saveData = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
     if (calm || saveData) return;
     const start = () => {
-      v.currentTime = 0;
+      if (v.readyState >= 1 && v.currentTime !== 0) v.currentTime = 0;
       v.play().then(() => setPlaying(true)).catch(() => setPlaying(false));
     };
     // Roll the trailer from its first frame the moment the loader glitches
@@ -38,7 +38,6 @@ export default function Hero() {
       start();
       return;
     }
-    v.load();
     const mo = new MutationObserver(() => {
       if (gone(loader)) {
         mo.disconnect();

@@ -217,49 +217,66 @@
     "a6": "Share only with your own browser. Riot credentials stay on your phone. This connection expires after 90 days; sign out here or stop sharing in the app to revoke it."
   },
   "pricing": {
-    "eyebrow": "Pricing",
-    "title": "Queue-ready plans for every agent.",
-    "lead": "Pick a tier that matches your match-night workflow. Cancel anytime.",
-    "toggle_label": "Billing period",
+    "eyebrow": "Plans",
+    "title": "Free on Android. Upgrade when you want more.",
+    "lead": "Start free on Android with ads. Upgrade in the app under Settings → Premium for ad-free use, Performance Coach, ValSync PC access, or a one-time Lifetime pass.",
+    "note": "Plans are purchased through Google Play inside the VALSYNC Android app (Settings → Premium). Google Play sets the exact local price at checkout.",
+    "pc_link": "Download ValSync PC",
     "toggle_monthly": "Monthly",
     "toggle_yearly": "Yearly",
-    "badge_popular": "Most Popular",
+    "yearly_save": "Save up to 42%",
+    "currency_label": "Currency",
+    "rate_exact": "Play Store price",
+    "rate_fx": "Live FX estimate",
     "free_price": "Free",
-    "custom_price": "Custom",
-    "per_month": "/mo",
-    "monthly_billing": "Billed monthly",
-    "yearly_billing": "Billed yearly",
-    "free_billing": "No credit card required",
-    "enterprise_billing": "Let's build together",
     "starter": {
-      "name": "Starter",
-      "description": "For players who want a calm store checker and party glance.",
-      "cta": "Get started",
-      "feature_1": "Daily store checker",
-      "feature_2": "Party status readout",
-      "feature_3": "Recent match history",
-      "feature_4": "Community release notes",
-      "feature_5": "Email support"
+      "cta": "Get on Google Play"
     },
-    "pro": {
-      "name": "Pro",
-      "description": "For players who want Night Market alerts and deeper match review.",
-      "cta": "Start Pro trial",
-      "feature_1": "Everything in Starter",
-      "feature_2": "Night Market watchlist alerts",
-      "feature_3": "Advanced match review",
-      "feature_4": "Unlimited skin watchlist",
-      "feature_5": "Priority support"
-    },
-    "enterprise": {
-      "name": "Enterprise",
-      "description": "For teams and creators who need squad-wide tooling.",
-      "cta": "Contact sales",
-      "feature_1": "Everything in Pro",
-      "feature_2": "Squad management",
-      "feature_3": "Custom integrations",
-      "feature_4": "Dedicated account manager",
-      "feature_5": "SLA & uptime guarantees"
+    "plans": {
+      "free": {
+        "name": "Free",
+        "cadence": "Android · With ads",
+        "description": "Everything you need to check your rank, matches, party, and loadout.",
+        "cta": "Get on Google Play",
+        "feature_1": "Match history and personal stats",
+        "feature_2": "Party and social tools",
+        "feature_3": "Loadout and public game reference",
+        "feature_4": "Premier information",
+        "feature_5": "Support and app updates"
+      },
+      "premium": {
+        "name": "Premium",
+        "cadence_monthly": "Monthly · Auto-renew or prepaid",
+        "cadence_yearly": "Yearly · Auto-renew or prepaid",
+        "description": "Ad-free Android experience with agent themes, Performance Coach, and developer chat.",
+        "cta": "Get Premium",
+        "feature_1": "Everything in Free, with no ads",
+        "feature_2": "All agent themes & icon colors",
+        "feature_3": "Performance Coach & offline player data",
+        "feature_4": "Live developer chat & priority support"
+      },
+      "premium_plus": {
+        "name": "Premium+",
+        "badge": "Includes PC",
+        "cadence_monthly": "Monthly · Auto-renewing",
+        "cadence_yearly": "Yearly · Auto-renewing",
+        "description": "Full Android and desktop access with ValSync PC for Windows and Linux.",
+        "cta": "Get Premium+",
+        "feature_1": "Everything in Premium",
+        "feature_2": "ValSync PC for Windows & Linux",
+        "feature_3": "Round timelines & desktop match review",
+        "feature_4": "Same Google account unlocks PC"
+      },
+      "lifetime": {
+        "name": "Lifetime",
+        "cadence": "One-time purchase · No subscription",
+        "description": "Pay once in the Android app and keep Premium+ and ValSync PC forever.",
+        "cta": "Get Lifetime",
+        "feature_1": "Everything in Premium+",
+        "feature_2": "ValSync PC for Windows & Linux",
+        "feature_3": "No recurring subscription",
+        "feature_4": "Future app updates included"
+      }
     }
   },
   "cta": {

@@ -167,7 +167,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <div className="auth-loader-card">
             <div className="auth-loader-head">
               <div className="auth-loader-logo">
-                <img src="loader-logo.png" alt="" width="34" height="34" />
+                <img src={`${B}/loader-logo.png`} alt="" width="34" height="34" />
               </div>
               <div className="auth-loader-titles">
                 <div className="auth-loader-title">VALSYNC LINK</div>
@@ -210,7 +210,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script
           dangerouslySetInnerHTML={{
             __html:
-              "(function(){var l=document.getElementById('auth-loader');if(!l)return;var start=performance.now();var minMs=700;var done=false;var dismiss=function(){if(done)return;done=true;var wait=Math.max(0,minMs-(performance.now()-start));setTimeout(function(){l.classList.add('is-leaving');setTimeout(function(){l.style.display='none';},420);},wait);};if(document.readyState==='complete')dismiss();else window.addEventListener('load',dismiss,{once:true});})();",
+              "(function(){var l=document.getElementById('auth-loader');if(!l)return;var start=performance.now();var minMs=700;var maxMs=2500;var done=false;var timer=0;var dismiss=function(){if(done)return;done=true;if(timer)clearTimeout(timer);var wait=Math.max(0,minMs-(performance.now()-start));setTimeout(function(){l.style.pointerEvents='none';l.classList.add('is-leaving');setTimeout(function(){l.style.display='none';},420);},wait);};if(document.readyState==='complete')dismiss();else{window.addEventListener('load',dismiss,{once:true});window.addEventListener('pageshow',dismiss,{once:true});timer=setTimeout(dismiss,maxMs);}})();",
           }}
         />
         <I18nProvider>
