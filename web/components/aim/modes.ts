@@ -294,15 +294,15 @@ export const MODES: ModeMeta[] = [
 ];
 
 export const TIERS = [
-  { name: "Iron", at: 0, color: "var(--rank-iron)" },
-  { name: "Bronze", at: 0.2, color: "var(--rank-bronze)" },
-  { name: "Silver", at: 0.32, color: "var(--rank-silver)" },
-  { name: "Gold", at: 0.44, color: "var(--rank-gold)" },
-  { name: "Platinum", at: 0.56, color: "var(--rank-platinum)" },
-  { name: "Diamond", at: 0.67, color: "var(--rank-diamond)" },
-  { name: "Ascendant", at: 0.78, color: "var(--rank-ascendant)" },
-  { name: "Immortal", at: 0.89, color: "var(--rank-immortal)" },
-  { name: "Radiant", at: 1, color: "var(--rank-radiant)" },
+  { rankKey: "companion.rank1", at: 0, color: "var(--rank-iron)" },
+  { rankKey: "companion.rank2", at: 0.2, color: "var(--rank-bronze)" },
+  { rankKey: "companion.rank3", at: 0.32, color: "var(--rank-silver)" },
+  { rankKey: "companion.rank4", at: 0.44, color: "var(--rank-gold)" },
+  { rankKey: "companion.rank5", at: 0.56, color: "var(--rank-platinum)" },
+  { rankKey: "companion.rank6", at: 0.67, color: "var(--rank-diamond)" },
+  { rankKey: "companion.rank7", at: 0.78, color: "var(--rank-ascendant)" },
+  { rankKey: "companion.rank8", at: 0.89, color: "var(--rank-immortal)" },
+  { rankKey: "companion.rank9", at: 1, color: "var(--rank-radiant)" },
 ] as const;
 
 export function tierFor(meta: ModeMeta, score: number) {

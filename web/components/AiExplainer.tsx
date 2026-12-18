@@ -54,7 +54,7 @@ export default function AiExplainer({ doc }: { doc: "privacy" | "terms" }) {
 
   return (
     <>
-      <section className="ai-explain container" aria-label="AI explainer">
+      <section className="ai-explain container" aria-label={t("legal.ai.aria")}>
         <h2 className="t-headline">{t("legal.ai.title")}</h2>
         <p className="t-lead" style={{ marginTop: 10 }}>{t("legal.ai.lead")}</p>
         <p className="t-mono" style={{ marginTop: 12 }}>{t("legal.ai.note")}</p>

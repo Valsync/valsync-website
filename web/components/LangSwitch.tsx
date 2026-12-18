@@ -6,7 +6,7 @@ import { LOCALES, useI18n } from "@/lib/i18n";
 // screen-reader behaviour, and the OS list handles 28 rows better than a
 // hand-rolled popover would.
 export default function LangSwitch() {
-  const { lang, setLang } = useI18n();
+  const { lang, setLang, t } = useI18n();
   const current = LOCALES.find((l) => l.code === lang) ?? LOCALES[0];
 
   return (
@@ -18,7 +18,7 @@ export default function LangSwitch() {
         className="lang-select"
         value={lang}
         onChange={(e) => setLang(e.target.value)}
-        aria-label="Language"
+        aria-label={t("nav.language")}
       >
         {LOCALES.map((l) => (
           <option key={l.code} value={l.code}>

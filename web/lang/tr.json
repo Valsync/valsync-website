@@ -70,7 +70,13 @@
     "pricing": "Fiyatlandırma",
     "search_cta": "Oyuncu Ara",
     "get_app": "Uygulama",
-    "aim": "Nişan Antrenörü"
+    "aim": "Nişan Antrenörü",
+    "my_stats": "İstatistiklerim",
+    "pc": "ValSync PC",
+    "primary": "Birincil gezinme",
+    "mobile": "Mobil navigasyon",
+    "language": "Dil",
+    "back_to_top": "Başa dön"
   },
   "hero": {
     "word1": "Takip Et",
@@ -84,7 +90,14 @@
     "sub3": "Taktikleri keşfet.",
     "sub4": "Her maçta hükmet.",
     "cta_primary": "Oyuncuyu Analiz Et",
-    "cta_secondary": "Canlı Maç"
+    "cta_secondary": "Canlı Maç",
+    "video_play": "Arka plan videosunu oynat",
+    "video_pause": "Arka plan videosunu duraklat",
+    "sr_title": "VALSYNC: VALORANT için Android tamamlayıcı",
+    "strip_price": "Fiyat",
+    "strip_signin": "Oturum aç",
+    "strip_signin_val": "Riot Games hesabı",
+    "strip_web_val": "Tarayıcınızda"
   },
   "hud": {
     "label": "Canlı yardımcı panel",
@@ -201,18 +214,20 @@
   },
   "faq": {
     "title": "Gösteriş değil, net sinyal isteyen oyuncular için yapıldı.",
-    "q1": "Riot hesabına ihtiyacım var mı?",
-    "a1": "VALSYNC, Riot ile giriş akışına göre tasarlanır. Böylece hesaba özel ekranlar sadece o hesabın sahibine bağlı kalır.",
-    "q2": "VALSYNC hangi platformlarda?",
-    "a2": "Google Play üzerinden Android'de. Tarayıcı sürümü geliştiriliyor — aynı paneller, kurulum gerekmeden.",
-    "q3": "Uygulamadan neleri kontrol edebilirim?",
-    "a3": "Önizleme ana VALSYNC döngüsünü kapsar: Ana Sayfa, Mağaza, Takım, Maçlar, Teçhizat ve Sosyal.",
-    "q4": "Mağaza kontrolü nasıl çalışır?",
-    "a4": "VALSYNC, birden fazla tarayıcı sekmesi açmadan nelerin geldiğini görebilmen için mağazayı, Gece Pazarı'nı ve skin takip listesini gösterir.",
-    "q5": "Takımımı veya grubumu takip edebilir miyim?",
-    "a5": "Evet. Parti modülü, lobi dolmadan önce kimin çevrimiçi olduğunu, kimin maçta olduğunu ve ekibin hangi rollerde eksiği olduğunu gösterir.",
-    "q6": "VALSYNC verilerimi toplar veya satar mı?",
-    "a6": "Yalnızca kendi tarayıcınla paylaş. Riot kimlik bilgileri telefonda kalır. Bağlantı 90 gün sonra sona erer; burada çıkış yaparak veya uygulamada paylaşımı durdurarak iptal edebilirsin."
+    "q1": "Riot Games hesabına ihtiyacım var mı?",
+    "a1": "Herkese açık referans içeriği ve bu prototip bir hesap gerektirmez. Kişisel istatistikler, Yüklemeler, Parti, sosyal ve Premier özellikler, Android uygulamasında Riot Games'te oturum açmayı gerektirir.",
+    "q2": "Valsync hangi platformları destekliyor?",
+    "a2": "Valsync bir Android uygulamasıdır. Bu web sitesi ürün bilgileri ve açıklayıcı bir inceleme kılavuzu sağlar.",
+    "q3": "Uygulamada neyi kontrol edebilirim?",
+    "a3": "Geçerli gezinme Ana Sayfa, Geçmiş, Yüklemeler, Parti, Sosyal, Viki ve Premier kapsar. Kişisel mağaza ve Gece Pazarı takibi kaldırıldı.",
+    "q4": "Maçtan önce rakipleri görebilir miyim?",
+    "a4": "Hayır. Temsilci seçimi sırasında uygulama, oyuncuyu ve müttefiklerini gösterir. Maç başlamadan önce rakipleri tanımlamaz veya analiz etmez.",
+    "q5": "Parti yönetebilir miyim?",
+    "a5": "Oturum açan oyuncu bir parti oluşturabilir veya bir partiye katılabilir, arkadaşlarını davet edebilir, kod paylaşabilir ve eşleştirmeye başlayabilir. Bu eylemler Riot Games dahili hizmetlerini kullanır ve Riot Games'in incelemesini gerektirir.",
+    "q6": "Valsync verileri nasıl işler?",
+    "a6": "Riot Games jetonları Android cihazında şifrelenir. Uygulama ayrıca isteğe bağlı analizleri, reklamları, destek hizmetlerini ve yerel sohbet geçmişini de kullanır. Ayrıntılar için Gizlilik Politikasını okuyun.",
+    "title_pre": "Kurmadan önce",
+    "title_post": "sorular."
   },
   "pricing": {
     "eyebrow": "Fiyatlandırma",
@@ -258,7 +273,20 @@
       "feature_3": "Özel entegrasyonlar",
       "feature_4": "Özel hesap yöneticisi",
       "feature_5": "SLA ve çalışma süresi garantileri"
-    }
+    },
+    "heading_tail": "Android üzerinde.",
+    "free_lead": "Android uygulamasının reklamlar içeren ücretsiz bir katmanı ve isteğe bağlı bir Premium aboneliği vardır.",
+    "free_feature_1": "Maç geçmişi ve kişisel istatistikler",
+    "free_feature_2": "Parti ve sosyal araçlar",
+    "free_feature_3": "Yüklemeler ve herkese açık oyun referansı",
+    "free_feature_4": "Premier bilgi",
+    "free_feature_5": "Destek ve uygulama güncellemeleri",
+    "platform_label": "platformu",
+    "platform_value": "Android",
+    "card_label": "Kredi kartı gerekli",
+    "card_value": "Hayır",
+    "premium_label": "Premium",
+    "premium_value": "İsteğe bağlı"
   },
   "cta": {
     "badge": "VALSYNC bekleme listesi",
@@ -292,7 +320,12 @@
   },
   "footer": {
     "left": "VALSYNC - Valorant için taktiksel yardımcı",
-    "right": "Maç gecesi için taktik hazırlık."
+    "right": "Maç gecesi için taktik hazırlık.",
+    "product": "Ürün",
+    "elsewhere": "Başka yerde",
+    "delete_account": "Hesabı sil",
+    "copyright": "© {year} VALSYNC · Riot Games, Inc.'e bağlı değildir.",
+    "trademark": "Valorant Riot Games, Inc.'in ticari markasıdır."
   },
   "legal": {
     "ai": {
@@ -300,7 +333,8 @@
       "lead": "Herhangi bir yapay zekâ asistanına dokunun — sayfa metnini kopyalayıp sohbeti sizin için hazır açalım.",
       "note": "Sohbet metni otomatik almazsa panodan yapıştırın.",
       "toast": "Metin kopyalandı — {provider} içine yapıştırın.",
-      "prompt": "{url} adresindeki VALSYNC {doc} metnini okuyup basit ve anlaşılır bir dille açıkla. Bir kullanıcının bilmesi gereken en önemli noktaları öne çıkar. Kullanıcının dilinde yanıt ver."
+      "prompt": "{url} adresindeki VALSYNC {doc} metnini okuyup basit ve anlaşılır bir dille açıkla. Bir kullanıcının bilmesi gereken en önemli noktaları öne çıkar. Kullanıcının dilinde yanıt ver.",
+      "aria": "Yapay zeka açıklayıcısı"
     },
     "privacy": {
       "title": "Gizlilik Politikası",
@@ -461,7 +495,8 @@
     "cta": "Riot ID'ni Ara",
     "eyebrow": "Son söz",
     "lead": "VALSYNC'i aç, bir Riot ID yapıştır, okuma kendini doldurur. İlk arama için kayıt gerekmez.",
-    "download": "VALSYNC'i Google Play'den indir"
+    "download": "VALSYNC'i Google Play'den indir",
+    "support": "Geliştirmeyi destekleyin"
   },
   "competitors": {
     "eyebrow": "VALSYNC nasıl karşılaştırılır",
@@ -772,11 +807,114 @@
       "redo": "Tekrar ölç",
       "cancel": "Kapat",
       "os_note": "Tarayıcın ham fare girdisi sunmuyor, bu yüzden ölçüm Windows işaretçi hızını da içeriyor. Doğru sonuç için 6/11’de ve gelişmiş hassasiyet kapalı tut."
+    },
+    "scn": {
+      "eyebrow": "Senaryolar",
+      "new": "Yeni",
+      "map": "Harita",
+      "weapon": "Silah",
+      "enemies": "düşmanlar",
+      "keys_hint": "WASD hareketi · Shift yürüyüşü · Ctrl çömelme · R yeniden yükleme · Esc duraklatma",
+      "kills": "Öldürme",
+      "you": "Sen",
+      "reloading": "Yeniden yükleniyor",
+      "star1": "Her düşmanı temizle",
+      "star2": "Bunları {s} saniye veya daha kısa sürede temizleyin",
+      "star3": "Hasar alma",
+      "c_move": "Taşınmak",
+      "c_walk": "Yürümek (doğru)",
+      "c_crouch": "Çömelme",
+      "c_jump": "Zıplamak",
+      "c_reload": "Yeniden yükle",
+      "c_pause": "Duraklat",
+      "outcome_win": "Zafer",
+      "outcome_dead": "elendi",
+      "outcome_time": "Zaman doldu",
+      "killed_by": "{name} tarafından elendi",
+      "cleared_in": "Tur süresi {s} sn",
+      "report": "Raporu sonlandır",
+      "health_left": "Sağlık kaldı",
+      "head_kills": "Kafadan vuruş öldürür",
+      "shots": "Ateş edildi",
+      "survivors": "{n} ayakta kaldı. Tur bittiğinde pozisyonları.",
+      "list": {
+        "cinder-pistol-retake": {
+          "name": "Tabancanın Yeniden Alınması",
+          "brief": "Beş rakip Cinder'ın meydanını ve alanını yan silahlarla tutuyor. Şerit çıkışını, girintiyi ve kemeri temizleyin, ardından alanı ele geçirin. Hızlı tepki verirler ve karşılık verirler, bu yüzden ateş etmeden önce durun."
+        }
+      }
     }
   },
   "stores": {
     "soon": "Yakında",
     "apple": "App Store",
     "huawei": "Huawei AppGallery"
+  },
+  "pc": {
+    "title": "Windows ve Linux için ValSync PC.",
+    "lead": "Bilgisayarınızdaki sıralamanız, maçlarınız ve tur zaman çizelgeleriniz. Riot Games'te bir kez oturum açın ve oturumunuzu açık tutun. Riot Games İstemcisine gerek yok.",
+    "requires": "ValSync PC, VALSYNC Premium+ ve Ömür Boyu planına dahildir. Planınızın bulunduğu Google hesabıyla oturum açtıktan sonra açılır.",
+    "windows": "Windows için indir",
+    "linux": "Debian / Ubuntu için indir",
+    "version_label": "Sürüm",
+    "updated_label": "Son güncelleme",
+    "version": "Her zaman en yeni sürüm · Windows 10/11 x64 · Debian/Ubuntu x86-64 · Güncellemeler uygulamanın içinden yüklenir",
+    "step1": "VALSYNC Android uygulamasında Premium+ edinin: Ayarlar → Premium.",
+    "step2": "ValSync PC'yi yükleyin ve aynı Google hesabıyla oturum açın.",
+    "step3": "Riot Games ile Giriş Yap'a tıklayın ve Oturumu açık tut'u seçin.",
+    "get_premium_plus": "Google Play tarihinde Premium+ edinin"
+  },
+  "gaza": {
+    "text": "Gazze için dua et",
+    "aria": "Dayanışma pankartı"
+  },
+  "phone": {
+    "store_note": "Mağaza uygulamada açılıyor",
+    "social_note": "Uygulamada sosyal açılır",
+    "wiki_note": "Wiki uygulamada açılır",
+    "premier_note": "Premier uygulamada açılır",
+    "label_home": "Ana Sayfa",
+    "label_career": "Kariyer",
+    "label_store": "Mağaza",
+    "label_loadout": "Yüklemeler",
+    "label_party": "Parti",
+    "label_social": "Sosyal",
+    "label_wiki": "Viki",
+    "label_premier": "Premier",
+    "label_back_career": "Kariyere Geri Dön",
+    "label_agent_id": "Temsilci Kimliği",
+    "label_rewards": "Ödüller",
+    "label_open_lobby": "Lobiyi aç",
+    "label_agent_mastery": "Ajan ustalığı",
+    "aria_preview": "VALSYNC uygulama önizlemesi: {screen}",
+    "roledescription": "etkileşimli uygulama önizlemesi"
+  },
+  "storeGallery": {
+    "title_a": "Kontrol ettiğiniz her şey.",
+    "title_b": "Bir uygulama.",
+    "sub": "Mağaza, rütbe, takım, istatistikler, Viki, Parti, VCT ve Yüklemeler",
+    "label": "Bağımsız VALORANT tamamlayıcı",
+    "aria_list": "VALSYNC, Google Play üzerinde: ekran görüntülerini listeliyor",
+    "prev": "Önceki ekran görüntüleri",
+    "next": "Sonraki ekran görüntüleri",
+    "cta": "Google Play'da görün",
+    "alt_01": "Mağazanız. Herhangi bir yer. Günlük teklifler, paketler ve Gece Pazarı.",
+    "alt_02": "Bir sonraki dereceniz burada başlar. Bir bakışta ilerlemenizi ve lobinizi sıralayın.",
+    "alt_03": "Ekibinize yakın kalın. Bir bakışta arkadaş varlığı.",
+    "alt_04": "Performansınızı anlayın. Maç geçmişi ve kişisel istatistikler.",
+    "alt_05": "Temsilcilerinizi tanıyın. Ajanlar, silahlar, haritalar ve daha fazlası.",
+    "alt_06": "Partinizi yönetin. Parti durumu, oyun modları ve parti kodları.",
+    "alt_07": "Rekabeti takip edin. VCT programlar, sonuçlar ve parantez.",
+    "alt_08": "Bunu ekipmanınız yapın. Görünümler, arkadaşlar ve silah önizlemeleri."
+  },
+  "deleteAccount": {
+    "eyebrow": "Hesap silme",
+    "title": "VALSYNC hesabınızı silin",
+    "h1": "Uygulamada",
+    "p1": "Ayarlar → Arkadaşları davet et → VALSYNC hesabını sil öğesini açın. Onaylamak için şifrenizi girin.",
+    "h2": "Uygulamaya erişemiyorsanız",
+    "p2": "<a href=\"mailto:abdullaheltiby@tutamail.com?subject=VALSYNC%20account%20deletion\">abdullaheltiby@tutamail.com</a>'a, VALSYNC hesabınızın e-postasından e-posta gönderin ve silmemizi isteyin. Sizden mülkiyeti doğrulamanızı isteyebiliriz.",
+    "h3": "Silme neyi kaldırır?",
+    "p3": "Silme işlemi, VALSYNC oturum açma işleminizi, adlandırılmış davet kayıtlarınızı ve yönlendirme ilerleme durumunuzu kaldırır. Başka birinin bağlantısı aracılığıyla katıldıysanız, hesabınız artık bu kişinin birleştirilmiş toplamına dahil edilmez. Halihazırda alınan anonim analizler hesabınızdan ayrıdır. Diğer veriler ve silme talepleri için <a href=\"privacy.html\">Gizlilik Politikamıza</a> bakın."
   }
 }

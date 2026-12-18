@@ -1,6 +1,7 @@
 "use client";
 import { useRef } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import { useI18n } from "@/lib/i18n";
 import Mark from "./hud/Mark";
 import PlayDownloadIcon from "./hud/PlayDownloadIcon";
 
@@ -10,17 +11,18 @@ const PLAY_URL = "https://play.google.com/store/apps/details?id=com.valsync.app"
 // The Google Play listing art, in listing order. Alt text carries each
 // card's own headline and subline.
 const SHOTS = [
-  ["01-store", "Your store. Anywhere. Daily offers, bundles and Night Market."],
-  ["02-rank", "Your next rank starts here. Rank progress and your lobby at a glance."],
-  ["03-social", "Stay close to your squad. Friend presence at a glance."],
-  ["04-matches", "Understand your performance. Match history and personal stats."],
-  ["05-wiki", "Know your agents. Agents, weapons, maps and more."],
-  ["06-party", "Run your party. Party status, game modes and party codes."],
-  ["07-vct", "Follow the competition. VCT schedules, results and brackets."],
-  ["08-loadout", "Make it your loadout. Skins, buddies and weapon previews."],
+  ["01-store", "storeGallery.alt_01"],
+  ["02-rank", "storeGallery.alt_02"],
+  ["03-social", "storeGallery.alt_03"],
+  ["04-matches", "storeGallery.alt_04"],
+  ["05-wiki", "storeGallery.alt_05"],
+  ["06-party", "storeGallery.alt_06"],
+  ["07-vct", "storeGallery.alt_07"],
+  ["08-loadout", "storeGallery.alt_08"],
 ] as const;
 
 export default function StoreGallery() {
+  const { t } = useI18n();
   const track = useRef<HTMLUListElement>(null);
 
   const step = (dir: 1 | -1) => {
@@ -42,31 +44,31 @@ export default function StoreGallery() {
         <header className="np-store-head">
           <Mark />
           <h2 className="np-display np-h2">
-            <span className="np-tt-a">Everything you check.</span>{" "}
-            <span className="np-tt-b">One app.</span>
+            <span className="np-tt-a">{t("storeGallery.title_a")}</span>{" "}
+            <span className="np-tt-b">{t("storeGallery.title_b")}</span>
           </h2>
-          <p className="np-sub">Store, rank, squad, stats, wiki, party, VCT and loadout</p>
-          <p className="np-label">Independent VALORANT companion</p>
+          <p className="np-sub">{t("storeGallery.sub")}</p>
+          <p className="np-label">{t("storeGallery.label")}</p>
         </header>
 
         <div className="np-store-rail">
-          <ul className="np-store-track" ref={track} aria-label="VALSYNC on Google Play: listing screenshots">
-            {SHOTS.map(([file, alt]) => (
+          <ul className="np-store-track" ref={track} aria-label={t("storeGallery.aria_list")}>
+            {SHOTS.map(([file, altKey]) => (
               <li key={file}>
-                <img src={`${B}/img/store/${file}.webp`} alt={alt} width="720" height="1280" loading="lazy" decoding="async" />
+                <img src={`${B}/img/store/${file}.webp`} alt={t(altKey)} width="720" height="1280" loading="lazy" decoding="async" />
               </li>
             ))}
           </ul>
           <div className="np-store-controls">
-            <button type="button" onClick={() => step(-1)} aria-label="Previous screenshots">
+            <button type="button" onClick={() => step(-1)} aria-label={t("storeGallery.prev")}>
               <ChevronLeft size={20} strokeWidth={2.25} aria-hidden />
             </button>
-            <button type="button" onClick={() => step(1)} aria-label="Next screenshots">
+            <button type="button" onClick={() => step(1)} aria-label={t("storeGallery.next")}>
               <ChevronRight size={20} strokeWidth={2.25} aria-hidden />
             </button>
             <a className="np-btn" href={PLAY_URL} target="_blank" rel="noreferrer noopener">
               <PlayDownloadIcon size={18} />
-              See it on Google Play
+              {t("storeGallery.cta")}
             </a>
           </div>
         </div>

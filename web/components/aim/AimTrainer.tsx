@@ -169,7 +169,7 @@ function Arena({
               <b>{result.run.score.toLocaleString()}</b>
               {isBest && <span className="aim-pb">{t("aim.new_best")}</span>}
             </div>
-            <div className="aim-tier" style={{ color: tier.color }}>{tier.name}</div>
+            <div className="aim-tier" style={{ color: tier.color }}>{t(tier.rankKey)}</div>
             <dl className="aim-result-grid">
               <div><dt>{t("aim.hud_acc")}</dt><dd>{pct(result.run.accuracy)}</dd></div>
               {meta.id !== "track" && <div><dt>{t("aim.hits")}</dt><dd>{result.run.hits}/{result.run.shots}</dd></div>}
@@ -334,7 +334,7 @@ export default function AimTrainer() {
                   <span>
                     {t("aim.best")} <b>{b ? b.toLocaleString() : "—"}</b>
                   </span>
-                  {tier && <span className="aim-mode-tier" style={{ color: tier.color }}>{tier.name}</span>}
+                  {tier && <span className="aim-mode-tier" style={{ color: tier.color }}>{t(tier.rankKey)}</span>}
                 </span>
                 <Spark runs={runs} />
               </button>

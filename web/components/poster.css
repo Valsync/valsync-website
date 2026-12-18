@@ -787,8 +787,13 @@ body::before {
 
 .np-price-word {
   grid-column: 1 / 7;
+  min-width: 0;
   font-size: clamp(7rem, 24vw, 22rem);
   line-height: 0.78;
+}
+.np-price-word > span {
+  display: inline-block;
+  white-space: nowrap;
 }
 .np-price-body {
   grid-column: 7 / -1;

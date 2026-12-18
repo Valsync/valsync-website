@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
 import PcDownload from "@/components/PcDownload";
+import { fetchPcReleaseServer } from "@/lib/pc-release";
+
+export const dynamic = "force-static";
 
 export const metadata: Metadata = {
   title: "ValSync PC for Windows and Linux",
@@ -16,6 +19,7 @@ export const metadata: Metadata = {
   },
 };
 
-export default function PcPage() {
-  return <main id="content"><PcDownload /></main>;
+export default async function PcPage() {
+  const release = await fetchPcReleaseServer();
+  return <main id="content"><PcDownload initialRelease={release} /></main>;
 }

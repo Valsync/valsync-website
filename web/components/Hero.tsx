@@ -71,7 +71,7 @@ export default function Hero() {
         type="button"
         className="np-video-toggle"
         onClick={toggle}
-        aria-label={playing ? "Pause background video" : "Play background video"}
+        aria-label={playing ? t("hero.video_pause") : t("hero.video_play")}
       >
         {playing ? <Pause size={16} strokeWidth={2.25} aria-hidden /> : <Play size={16} strokeWidth={2.25} aria-hidden />}
       </button>
@@ -79,7 +79,7 @@ export default function Hero() {
         <div className="np-grid np-hero-stage">
           {/* The trailer carries the hero; the headline stays for search engines
               and screen readers only. */}
-          <h1 className="sr-only">VALSYNC: the Android companion for VALORANT</h1>
+          <h1 className="sr-only">{t("hero.sr_title")}</h1>
 
           <div className="np-hero-phone np-phone-slot" data-phone-slot="hero">
             <InteractivePhone priority />
@@ -105,16 +105,16 @@ export default function Hero() {
             <dd>{t("hud.noise_val")}</dd>
           </div>
           <div>
-            <dt className="np-label">Price</dt>
+            <dt className="np-label">{t("hero.strip_price")}</dt>
             <dd>{t("pricing.free_price")}</dd>
           </div>
           <div>
-            <dt className="np-label">Sign-in</dt>
-            <dd>Riot account</dd>
+            <dt className="np-label">{t("hero.strip_signin")}</dt>
+            <dd>{t("hero.strip_signin_val")}</dd>
           </div>
           <div>
             <dt className="np-label">{t("companion.web")}</dt>
-            <dd>In your browser</dd>
+            <dd>{t("hero.strip_web_val")}</dd>
           </div>
         </dl>
       </div>

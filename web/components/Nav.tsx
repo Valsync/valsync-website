@@ -40,7 +40,7 @@ export default function Nav() {
           <span>VALSYNC</span>
         </a>
 
-        <nav className="nav-right" aria-label="Primary">
+        <nav className="nav-right" aria-label={t("nav.primary")}>
           <div className="nav-links">
             {links.map((l) => (
               <a key={l.label} href={l.href}>

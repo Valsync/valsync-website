@@ -28,7 +28,7 @@ export default function FinalCta() {
               target="_blank"
               rel="noreferrer noopener"
             >
-              Support development
+              {t("fcta.support")}
             </a>
           </div>
           <div className="np-soon">

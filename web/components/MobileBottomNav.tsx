@@ -31,7 +31,7 @@ export default function MobileBottomNav() {
   if (/\/play(?:\.html)?\/?$/.test(pathname)) return null;
 
   return (
-    <nav className="mobnav" aria-label="Mobile navigation">
+    <nav className="mobnav" aria-label={t("nav.mobile")}>
       {tabs.map((tab, i) => {
         const Icon = tab.icon;
         const isActive = active === i;

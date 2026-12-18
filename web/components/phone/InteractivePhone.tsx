@@ -22,27 +22,27 @@ const nav = (i: number, label: string, to?: Screen, note?: string): Spot => ({
   note,
 });
 const BAR: Spot[] = [
-  nav(0, "Home", "home"),
-  nav(1, "Career", "career"),
-  nav(2, "Store", undefined, "Store opens in the app"),
-  nav(3, "Loadout", "loadout"),
-  nav(4, "Party", "party"),
-  nav(5, "Social", undefined, "Social opens in the app"),
-  nav(6, "Wiki", undefined, "Wiki opens in the app"),
-  nav(7, "Premier", undefined, "Premier opens in the app"),
+  nav(0, "phone.label_home", "home"),
+  nav(1, "phone.label_career", "career"),
+  nav(2, "phone.label_store", undefined, "phone.store_note"),
+  nav(3, "phone.label_loadout", "loadout"),
+  nav(4, "phone.label_party", "party"),
+  nav(5, "phone.label_social", undefined, "phone.social_note"),
+  nav(6, "phone.label_wiki", undefined, "phone.wiki_note"),
+  nav(7, "phone.label_premier", undefined, "phone.premier_note"),
 ];
 const AGENT_TABS: Spot[] = [
-  { x: 0, y: 5.8, w: 11, h: 5, label: "Back to Career", to: "career" },
-  { x: 24, y: 5.8, w: 20, h: 5, label: "Agent ID", to: "mastery" },
-  { x: 50, y: 5.8, w: 20, h: 5, label: "Rewards", to: "rewards" },
+  { x: 0, y: 5.8, w: 11, h: 5, label: "phone.label_back_career", to: "career" },
+  { x: 24, y: 5.8, w: 20, h: 5, label: "phone.label_agent_id", to: "mastery" },
+  { x: 50, y: 5.8, w: 20, h: 5, label: "phone.label_rewards", to: "rewards" },
 ];
 const SPOTS: Record<Screen, Spot[]> = {
   home: [
-    { x: 8, y: 23.7, w: 41, h: 5, label: "Open lobby", to: "party" },
-    { x: 50.7, y: 23.7, w: 41, h: 5, label: "Social", note: "Social opens in the app" },
+    { x: 8, y: 23.7, w: 41, h: 5, label: "phone.label_open_lobby", to: "party" },
+    { x: 50.7, y: 23.7, w: 41, h: 5, label: "phone.label_social", note: "phone.social_note" },
     ...BAR,
   ],
-  career: [{ x: 3.7, y: 20.7, w: 92.5, h: 8, label: "Agent mastery", to: "mastery" }, ...BAR],
+  career: [{ x: 3.7, y: 20.7, w: 92.5, h: 8, label: "phone.label_agent_mastery", to: "mastery" }, ...BAR],
   mastery: AGENT_TABS,
   rewards: AGENT_TABS,
   loadout: BAR,
@@ -91,7 +91,7 @@ export default function InteractivePhone({ className, priority = false }: { clas
     tapCount.current += 1;
     setRipple({ x: e.clientX - box.left, y: e.clientY - box.top, k: tapCount.current });
     if (spot.to) go(spot.to);
-    else if (spot.note) flash(spot.note);
+    else if (spot.note) flash(t(spot.note));
   };
 
   const onDown = (e: ReactPointerEvent) => {
@@ -125,8 +125,8 @@ export default function InteractivePhone({ className, priority = false }: { clas
         onPointerUp={onUp}
         onPointerCancel={() => (drag.current = null)}
         role="group"
-        aria-roledescription="interactive app preview"
-        aria-label={`VALSYNC app preview: ${t(`appGallery.${screen}.name`)}`}
+        aria-roledescription={t("phone.roledescription")}
+        aria-label={t("phone.aria_preview").replace("{screen}", t(`appGallery.${screen}.name`))}
       >
         <AnimatePresence initial={false} custom={dir} mode="popLayout">
           <motion.img
@@ -153,7 +153,7 @@ export default function InteractivePhone({ className, priority = false }: { clas
             type="button"
             className="iphone-spot"
             style={{ left: `${s.x}%`, top: `${s.y}%`, width: `${s.w}%`, height: `${s.h}%` }}
-            aria-label={s.label}
+            aria-label={t(s.label)}
             onClick={(e) => press(s, e)}
           />
         ))}

@@ -72,7 +72,11 @@
     "get_app": "Get app",
     "my_stats": "My stats",
     "aim": "Aim Trainer",
-    "pc": "ValSync PC"
+    "pc": "ValSync PC",
+    "primary": "Primary navigation",
+    "mobile": "Mobile navigation",
+    "language": "Language",
+    "back_to_top": "Back to top"
   },
   "hero": {
     "word1": "Track",
@@ -86,7 +90,14 @@
     "sub3": "Discover lineups.",
     "sub4": "Dominate every match.",
     "cta_primary": "Analyze Player",
-    "cta_secondary": "Live Match"
+    "cta_secondary": "Live Match",
+    "video_play": "Play background video",
+    "video_pause": "Pause background video",
+    "sr_title": "VALSYNC: the Android companion for VALORANT",
+    "strip_price": "Price",
+    "strip_signin": "Sign-in",
+    "strip_signin_val": "Riot account",
+    "strip_web_val": "In your browser"
   },
   "hud": {
     "label": "Live companion",
@@ -204,17 +215,19 @@
   "faq": {
     "title": "Built for players who want signal, not spectacle.",
     "q1": "Do I need a Riot account?",
-    "a1": "VALSYNC is designed around Riot sign-in handoff, so account-specific surfaces stay tied to the player who owns them.",
-    "q2": "Which platforms is VALSYNC on?",
-    "a2": "Android through Google Play, and a web companion at www.valsync.website. Account data on the web requires pairing an updated Android app.",
-    "q3": "What can I check from the app?",
-    "a3": "The preview covers the main VALSYNC loop: Home, Store, Party, Matches, Loadout, and Social.",
-    "q4": "How does the store checker work?",
-    "a4": "VALSYNC surfaces the Valorant shop, Night Market, and a skin watchlist so you can glance at what is available without opening multiple browser tabs.",
-    "q5": "Can I track my squad or party?",
-    "a5": "Yes. The party module shows who is online, who is mid-match, and what roles the stack is missing before the lobby fills up.",
-    "q6": "Does VALSYNC collect or sell my data?",
-    "a6": "Share only with your own browser. Riot credentials stay on your phone. This connection expires after 90 days; sign out here or stop sharing in the app to revoke it."
+    "a1": "Public reference content and this prototype need no account. Personal stats, loadout, party, social and Premier features require Riot sign-in in the Android app.",
+    "q2": "Which platforms does Valsync support?",
+    "a2": "Valsync is an Android app. This website provides product information and an illustrative reviewer walkthrough.",
+    "q3": "What can I check in the app?",
+    "a3": "The current navigation covers Home, History, Loadout, Party, Social, Wiki and Premier. Personal store and Night Market tracking have been removed.",
+    "q4": "Can I see opponents before a match?",
+    "a4": "No. During agent select, the app shows the player and allies. It does not identify or analyze opponents before a match starts.",
+    "q5": "Can I manage a party?",
+    "a5": "The signed-in player can create or join a party, invite friends, share a code and start matchmaking. These actions use Riot's internal services and require Riot review.",
+    "q6": "How does Valsync handle data?",
+    "a6": "Riot tokens are encrypted on the Android device. The app also uses optional analytics, ads, support services and local chat history. Read the Privacy Policy for details.",
+    "title_pre": "Questions before",
+    "title_post": "you install."
   },
   "pricing": {
     "eyebrow": "Pricing",
@@ -260,7 +273,20 @@
       "feature_3": "Custom integrations",
       "feature_4": "Dedicated account manager",
       "feature_5": "SLA & uptime guarantees"
-    }
+    },
+    "heading_tail": "on Android.",
+    "free_lead": "The Android app has a free tier with ads and an optional Premium subscription.",
+    "free_feature_1": "Match history and personal stats",
+    "free_feature_2": "Party and social tools",
+    "free_feature_3": "Loadout and public game reference",
+    "free_feature_4": "Premier information",
+    "free_feature_5": "Support and app updates",
+    "platform_label": "Platform",
+    "platform_value": "Android",
+    "card_label": "Card required",
+    "card_value": "No",
+    "premium_label": "Premium",
+    "premium_value": "Optional"
   },
   "cta": {
     "badge": "VALSYNC waitlist",
@@ -294,7 +320,12 @@
   },
   "footer": {
     "left": "VALSYNC - tactical companion for Valorant",
-    "right": "Tactical prep for match night."
+    "right": "Tactical prep for match night.",
+    "product": "Product",
+    "elsewhere": "Elsewhere",
+    "delete_account": "Delete account",
+    "copyright": "© {year} VALSYNC · Not affiliated with Riot Games, Inc.",
+    "trademark": "Valorant is a trademark of Riot Games, Inc."
   },
   "legal": {
     "ai": {
@@ -302,7 +333,8 @@
       "lead": "Tap any AI assistant — we'll copy the page text and open the chat ready for you.",
       "note": "If the chat doesn't pick up the prompt automatically, paste it from your clipboard.",
       "toast": "Prompt copied — paste it into {provider}.",
-      "prompt": "Please read VALSYNC's {doc} at {url} and explain it in simple, plain language. Highlight the most important points a user should know. Answer in the user's language."
+      "prompt": "Please read VALSYNC's {doc} at {url} and explain it in simple, plain language. Highlight the most important points a user should know. Answer in the user's language.",
+      "aria": "AI explainer"
     },
     "privacy": {
       "title": "Privacy Policy",
@@ -445,7 +477,8 @@
     "title": "Look up a player. Then go next.",
     "lead": "Open VALSYNC, paste a Riot ID, and the read-out fills in. No sign-up to look up the first one.",
     "cta": "Search Your Riot ID",
-    "download": "Get VALSYNC on Google Play"
+    "download": "Get VALSYNC on Google Play",
+    "support": "Support development"
   },
   "competitors": {
     "eyebrow": "How VALSYNC compares",
@@ -805,10 +838,65 @@
     "requires": "ValSync PC is included with VALSYNC Premium+ and the Lifetime plan. It opens after you sign in with the Google account that has your plan.",
     "windows": "Download for Windows",
     "linux": "Download for Debian / Ubuntu",
+    "version_label": "Version",
+    "updated_label": "Last updated",
     "version": "Always the newest version · Windows 10/11 x64 · Debian/Ubuntu x86-64 · Updates install from inside the app",
     "step1": "Get Premium+ in the VALSYNC Android app: Settings → Premium.",
     "step2": "Install ValSync PC and sign in with the same Google account.",
     "step3": "Click Sign in with Riot and choose Stay signed in.",
     "get_premium_plus": "Get Premium+ on Google Play"
+  },
+  "gaza": {
+    "text": "Pray for Gaza",
+    "aria": "Solidarity banner"
+  },
+  "phone": {
+    "store_note": "Store opens in the app",
+    "social_note": "Social opens in the app",
+    "wiki_note": "Wiki opens in the app",
+    "premier_note": "Premier opens in the app",
+    "label_home": "Home",
+    "label_career": "Career",
+    "label_store": "Store",
+    "label_loadout": "Loadout",
+    "label_party": "Party",
+    "label_social": "Social",
+    "label_wiki": "Wiki",
+    "label_premier": "Premier",
+    "label_back_career": "Back to Career",
+    "label_agent_id": "Agent ID",
+    "label_rewards": "Rewards",
+    "label_open_lobby": "Open lobby",
+    "label_agent_mastery": "Agent mastery",
+    "aria_preview": "VALSYNC app preview: {screen}",
+    "roledescription": "interactive app preview"
+  },
+  "storeGallery": {
+    "title_a": "Everything you check.",
+    "title_b": "One app.",
+    "sub": "Store, rank, squad, stats, wiki, party, VCT and loadout",
+    "label": "Independent VALORANT companion",
+    "aria_list": "VALSYNC on Google Play: listing screenshots",
+    "prev": "Previous screenshots",
+    "next": "Next screenshots",
+    "cta": "See it on Google Play",
+    "alt_01": "Your store. Anywhere. Daily offers, bundles and Night Market.",
+    "alt_02": "Your next rank starts here. Rank progress and your lobby at a glance.",
+    "alt_03": "Stay close to your squad. Friend presence at a glance.",
+    "alt_04": "Understand your performance. Match history and personal stats.",
+    "alt_05": "Know your agents. Agents, weapons, maps and more.",
+    "alt_06": "Run your party. Party status, game modes and party codes.",
+    "alt_07": "Follow the competition. VCT schedules, results and brackets.",
+    "alt_08": "Make it your loadout. Skins, buddies and weapon previews."
+  },
+  "deleteAccount": {
+    "eyebrow": "Account deletion",
+    "title": "Delete your VALSYNC account",
+    "h1": "In the app",
+    "p1": "Open Settings → Invite friends → Delete VALSYNC account. Enter your password to confirm.",
+    "h2": "If you cannot access the app",
+    "p2": "Email <a href=\"mailto:abdullaheltiby@tutamail.com?subject=VALSYNC%20account%20deletion\">abdullaheltiby@tutamail.com</a> from your VALSYNC account email and ask us to delete it. We may ask you to verify ownership.",
+    "h3": "What deletion removes",
+    "p3": "Deletion removes your VALSYNC sign-in, named invite records, and referral progress. If you joined through someone else's link, your account no longer counts toward their joined total. Anonymous analytics already received are separate from your account. See our <a href=\"privacy.html\">Privacy Policy</a> for other data and deletion requests."
   }
 }

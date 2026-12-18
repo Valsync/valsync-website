@@ -28,14 +28,14 @@ export default function Footer() {
           </div>
 
           <div className="footer-col">
-            <h4>Product</h4>
+            <h4>{t("footer.product")}</h4>
             <a href={`${B}${prefix}#app`}>{t("nav.app")}</a>
             <a href={`${B}${prefix}#pricing`}>{t("nav.pricing")}</a>
             <a href={dev ? "/aim" : "aim.html"}>{t("nav.aim")}</a>
           </div>
 
           <div className="footer-col">
-            <h4>Elsewhere</h4>
+            <h4>{t("footer.elsewhere")}</h4>
             <a href={PLAY_URL} target="_blank" rel="noreferrer noopener">
               <StoreIcon store="play" size={14} />
               Google Play
@@ -49,15 +49,15 @@ export default function Footer() {
             </a>
             <a href={dev ? "/privacy" : "privacy.html"}>{t("nav.privacy")}</a>
             <a href={dev ? "/terms" : "terms.html"}>{t("nav.terms")}</a>
-            <a href={dev ? "/delete-account" : "delete-account.html"}>Delete account</a>
+            <a href={dev ? "/delete-account" : "delete-account.html"}>{t("footer.delete_account")}</a>
           </div>
         </div>
 
         <div className="footer-bottom">
           <p className="t-mono">
-            © {new Date().getFullYear()} VALSYNC · Not affiliated with Riot Games, Inc.
+            {t("footer.copyright").replace("{year}", String(new Date().getFullYear()))}
           </p>
-          <p className="t-mono">Valorant is a trademark of Riot Games, Inc.</p>
+          <p className="t-mono">{t("footer.trademark")}</p>
         </div>
         <span className="footer-word" aria-hidden>VALSYNC</span>
       </div>

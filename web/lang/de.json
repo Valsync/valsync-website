@@ -70,7 +70,13 @@
     "pricing": "Preise",
     "search_cta": "Spieler suchen",
     "get_app": "App holen",
-    "aim": "Aim-Trainer"
+    "aim": "Aim-Trainer",
+    "my_stats": "Meine Statistiken",
+    "pc": "ValSync PC",
+    "primary": "Primäre Navigation",
+    "mobile": "Mobile Navigation",
+    "language": "Sprache",
+    "back_to_top": "Nach oben"
   },
   "hero": {
     "word1": "Verfolge",
@@ -84,7 +90,14 @@
     "sub3": "Entdecke Lineups.",
     "sub4": "Dominiere jedes Match.",
     "cta_primary": "Spieler analysieren",
-    "cta_secondary": "Live-Match"
+    "cta_secondary": "Live-Match",
+    "video_play": "Hintergrundvideo abspielen",
+    "video_pause": "Hintergrundvideo anhalten",
+    "sr_title": "VALSYNC: der Android Begleiter für VALORANT",
+    "strip_price": "Preis",
+    "strip_signin": "Anmelden",
+    "strip_signin_val": "Riot Games-Konto",
+    "strip_web_val": "In Ihrem Browser"
   },
   "hud": {
     "label": "Live-Begleitansicht",
@@ -201,18 +214,20 @@
   },
   "faq": {
     "title": "Gebaut für Spieler, die klare Signale wollen statt Show.",
-    "q1": "Brauche ich ein Riot-Konto?",
-    "a1": "VALSYNC ist rund um den Riot-Login aufgebaut, damit kontospezifische Ansichten beim Spieler bleiben, dem das Konto gehört.",
-    "q2": "Auf welchen Plattformen gibt es VALSYNC?",
-    "a2": "Auf Android über Google Play. Eine Browser-Version ist in Arbeit — dieselben Ansichten, ohne Installation.",
+    "q1": "Benötige ich ein Riot Games-Konto?",
+    "a1": "Für öffentliche Referenzinhalte und diesen Prototyp ist kein Konto erforderlich. Persönliche Statistiken, Ausstattung, Gruppe, soziale und Premier Funktionen erfordern eine Riot Games-Anmeldung in der Android-App.",
+    "q2": "Welche Plattformen unterstützt Valsync?",
+    "a2": "Valsync ist eine Android App. Diese Website bietet Produktinformationen und eine anschauliche Anleitung für Rezensenten.",
     "q3": "Was kann ich in der App überprüfen?",
-    "a3": "Die Vorschau zeigt den zentralen VALSYNC-Ablauf: Home, Shop, Party, Matches, Loadout und Social.",
-    "q4": "Wie funktioniert der Shop-Check?",
-    "a4": "VALSYNC zeigt den Shop, den Nachtmarkt und eine Skin-Wunschliste an, damit du auf einen Blick siehst, was verfügbar ist, ohne mehrere Browser-Tabs zu öffnen.",
-    "q5": "Kann ich mein Squad oder meine Party verfolgen?",
-    "a5": "Ja. Das Party-Modul zeigt, wer online ist, wer mitten im Match steckt und welche Rollen dem Stack fehlen, bevor die Lobby voll wird.",
-    "q6": "Sammelt oder verkauft VALSYNC meine Daten?",
-    "a6": "Teile nur mit deinem eigenen Browser. Riot-Zugangsdaten bleiben auf dem Handy. Die Verbindung endet nach 90 Tagen; Abmelden hier oder Teilen im App beenden widerruft sie."
+    "a3": "Die aktuelle Navigation umfasst Start, Verlauf, Ausstattung, Gruppe, Sozial, Wiki und Premier. Die Verfolgung persönlicher Geschäfte und Nachtmärkte wurde entfernt.",
+    "q4": "Kann ich Gegner vor einem Spiel sehen?",
+    "a4": "Nein. Während der Agentenauswahl zeigt die App den Spieler und seine Verbündeten an. Es identifiziert oder analysiert keine Gegner, bevor ein Spiel beginnt.",
+    "q5": "Kann ich eine Party leiten?",
+    "a5": "Der angemeldete Spieler kann eine Party erstellen oder einer beitreten, Freunde einladen, einen Code teilen und mit der Spielersuche beginnen. Diese Aktionen nutzen interne Dienste von Riot Games und erfordern eine Überprüfung durch Riot Games.",
+    "q6": "Wie geht Valsync mit Daten um?",
+    "a6": "Riot Games-Tokens werden auf dem Android-Gerät verschlüsselt. Die App nutzt außerdem optionale Analysen, Anzeigen, Supportdienste und den lokalen Chatverlauf. Weitere Informationen finden Sie in der Datenschutzerklärung.",
+    "title_pre": "Fragen vor",
+    "title_post": "der Installation."
   },
   "pricing": {
     "eyebrow": "Preise",
@@ -258,7 +273,20 @@
       "feature_3": "Individuelle Integrationen",
       "feature_4": "Dedizierter Account Manager",
       "feature_5": "SLA & Verfügbarkeitsgarantien"
-    }
+    },
+    "heading_tail": "am Android.",
+    "free_lead": "Die Android-App verfügt über eine kostenlose Stufe mit Werbung und ein optionales Premium-Abonnement.",
+    "free_feature_1": "Spielverlauf und persönliche Statistiken",
+    "free_feature_2": "Gruppe und soziale Tools",
+    "free_feature_3": "Ausstattung und öffentliche Spielreferenz",
+    "free_feature_4": "Premier Informationen",
+    "free_feature_5": "Support und App-Updates",
+    "platform_label": "Plattform",
+    "platform_value": "Android",
+    "card_label": "Kreditkarte erforderlich",
+    "card_value": "Nein",
+    "premium_label": "Premium",
+    "premium_value": "Optional"
   },
   "cta": {
     "badge": "VALSYNC Warteliste",
@@ -292,7 +320,12 @@
   },
   "footer": {
     "left": "VALSYNC - taktischer Begleiter für Valorant",
-    "right": "Taktische Vorbereitung für die Match Night."
+    "right": "Taktische Vorbereitung für die Match Night.",
+    "product": "Produkt",
+    "elsewhere": "Anderswo",
+    "delete_account": "Konto löschen",
+    "copyright": "© {year} VALSYNC · Nicht verbunden mit Riot Games, Inc.",
+    "trademark": "Valorant ist eine Marke von Riot Games, Inc."
   },
   "legal": {
     "ai": {
@@ -300,7 +333,8 @@
       "lead": "Wähle einen KI-Assistenten — wir kopieren den Seitentext und öffnen den Chat für dich.",
       "note": "Wenn der Chat den Text nicht automatisch übernimmt, fügen Sie ihn aus der Zwischenablage ein.",
       "toast": "Text kopiert — fügen Sie ihn in {provider} ein.",
-      "prompt": "Bitte lies VALSYNCs {doc} unter {url} und erkläre es in einfacher, verständlicher Sprache. Hebe die wichtigsten Punkte hervor, die ein Nutzer kennen sollte. Antworte in der Sprache des Nutzers."
+      "prompt": "Bitte lies VALSYNCs {doc} unter {url} und erkläre es in einfacher, verständlicher Sprache. Hebe die wichtigsten Punkte hervor, die ein Nutzer kennen sollte. Antworte in der Sprache des Nutzers.",
+      "aria": "KI-Erklärer"
     },
     "privacy": {
       "title": "Datenschutzerklärung",
@@ -461,7 +495,8 @@
     "cta": "Deine Riot-ID suchen",
     "eyebrow": "Letztes Wort",
     "lead": "VALSYNC öffnen, eine Riot-ID einfügen, und die Auswertung füllt sich. Keine Anmeldung für die erste Suche.",
-    "download": "VALSYNC bei Google Play holen"
+    "download": "VALSYNC bei Google Play holen",
+    "support": "Unterstützen Sie die Entwicklung"
   },
   "competitors": {
     "eyebrow": "So schlägt sich VALSYNC",
@@ -772,11 +807,114 @@
       "redo": "Neu messen",
       "cancel": "Schließen",
       "os_note": "Dein Browser bietet keine Rohdaten der Maus, daher enthält der Wert die Windows-Zeigergeschwindigkeit. Für ein genaues Ergebnis 6/11 und „Zeigerbeschleunigung verbessern“ aus."
+    },
+    "scn": {
+      "eyebrow": "Szenarien",
+      "new": "Neu",
+      "map": "Karte",
+      "weapon": "Seitenwaffe",
+      "enemies": "Feinde",
+      "keys_hint": "WASD bewegen · Shift gehen · Strg ducken · R neu laden · Esc Pause",
+      "kills": "Kills",
+      "you": "Du",
+      "reloading": "Neuladen",
+      "star1": "Beseitige jeden Feind",
+      "star2": "Löschen Sie sie in {s} Sekunden oder weniger",
+      "star3": "Nimm keinen Schaden",
+      "c_move": "Bewegen",
+      "c_walk": "Gehen (genau)",
+      "c_crouch": "Hocken",
+      "c_jump": "Springen",
+      "c_reload": "Neu laden",
+      "c_pause": "Pause",
+      "outcome_win": "Sieg",
+      "outcome_dead": "Eliminiert",
+      "outcome_time": "Die Zeit ist abgelaufen",
+      "killed_by": "Eliminiert durch {name}",
+      "cleared_in": "Rundenzeit {s} s",
+      "report": "Tötungsbericht",
+      "health_left": "Gesundheit übrig",
+      "head_kills": "Kopfschüsse töten",
+      "shots": "Schüsse fielen",
+      "survivors": "{n} stehen gelassen. Ihre Positionen am Ende der Runde.",
+      "list": {
+        "cinder-pistol-retake": {
+          "name": "Pistolenwiedereroberung",
+          "brief": "Fünf Gegner halten Cinders Platz und Gelände mit Seitenwaffen. Räumen Sie den Gassenausgang, die Nische und den Bogen frei und nehmen Sie dann das Gelände ein. Sie reagieren schnell und schießen zurück. Halten Sie also inne, bevor Sie schießen."
+        }
+      }
     }
   },
   "stores": {
     "soon": "Bald",
     "apple": "App Store",
     "huawei": "Huawei AppGallery"
+  },
+  "pc": {
+    "title": "ValSync PC für Windows und Linux.",
+    "lead": "Ihr Rang, Matches und Rundenzeitleisten auf Ihrem Computer. Melden Sie sich einmal bei Riot Games an und bleiben Sie angemeldet. Kein Riot Games-Client erforderlich.",
+    "requires": "ValSync PC ist im VALSYNC Premium+ und im Lifetime-Plan enthalten. Es wird geöffnet, nachdem Sie sich mit dem Google-Konto angemeldet haben, zu dem Ihr Plan gehört.",
+    "windows": "Herunterladen für Windows",
+    "linux": "Herunterladen für Debian / Ubuntu",
+    "version_label": "Version",
+    "updated_label": "Zuletzt aktualisiert",
+    "version": "Immer die neueste Version · Windows 10/11 x64 · Debian/Ubuntu x86-64 · Updates werden aus der App heraus installiert",
+    "step1": "Holen Sie sich Premium+ in der App VALSYNC Android: Einstellungen → Premium.",
+    "step2": "Installieren Sie ValSync PC und melden Sie sich mit demselben Google-Konto an.",
+    "step3": "Klicken Sie auf „Mit Riot Games anmelden“ und wählen Sie „Angemeldet bleiben“.",
+    "get_premium_plus": "Holen Sie sich Premium+ für Google Play"
+  },
+  "gaza": {
+    "text": "Für Gaza beten",
+    "aria": "Solidaritätsbanner"
+  },
+  "phone": {
+    "store_note": "Der Store wird in der App geöffnet",
+    "social_note": "Social wird in der App geöffnet",
+    "wiki_note": "Wiki wird in der App geöffnet",
+    "premier_note": "Premier wird in der App geöffnet",
+    "label_home": "Start",
+    "label_career": "Karriere",
+    "label_store": "Shop",
+    "label_loadout": "Ausstattung",
+    "label_party": "Gruppe",
+    "label_social": "Sozial",
+    "label_wiki": "Wiki",
+    "label_premier": "Premier",
+    "label_back_career": "Zurück zur Karriere",
+    "label_agent_id": "Agenten-ID",
+    "label_rewards": "Belohnungen",
+    "label_open_lobby": "Lobby öffnen",
+    "label_agent_mastery": "Agentenbeherrschung",
+    "aria_preview": "VALSYNC App-Vorschau: {screen}",
+    "roledescription": "interaktive App-Vorschau"
+  },
+  "storeGallery": {
+    "title_a": "Alles, was Sie überprüfen.",
+    "title_b": "Eine App.",
+    "sub": "Shop, Rang, Kader, Statistiken, Wiki, Gruppe, VCT und Ausstattung",
+    "label": "Unabhängiger VALORANT Begleiter",
+    "aria_list": "VALSYNC auf Google Play: Screenshots auflisten",
+    "prev": "Vorherige Screenshots",
+    "next": "Nächste Screenshots",
+    "cta": "Sehen Sie es auf Google Play",
+    "alt_01": "Ihr Shop. Überall. Tägliche Angebote, Pakete und Nachtmarkt.",
+    "alt_02": "Ihr nächster Rang beginnt hier. Rangfortschritt und Ihre Lobby auf einen Blick.",
+    "alt_03": "Bleiben Sie nah an Ihrem Team. Freundespräsenz auf einen Blick.",
+    "alt_04": "Verstehen Sie Ihre Leistung. Spielverlauf und persönliche Statistiken.",
+    "alt_05": "Kennen Sie Ihre Agenten. Agenten, Waffen, Karten und mehr.",
+    "alt_06": "Leite deine Party. Partystatus, Spielmodi und Partycodes.",
+    "alt_07": "Verfolgen Sie die Konkurrenz. VCT Zeitpläne, Ergebnisse und Klammern.",
+    "alt_08": "Machen Sie es zu Ihrem Loadout. Skins, Freunde und Waffenvorschauen."
+  },
+  "deleteAccount": {
+    "eyebrow": "Kontolöschung",
+    "title": "Löschen Sie Ihr VALSYNC-Konto",
+    "h1": "In der App",
+    "p1": "Öffnen Sie Einstellungen → Freunde einladen → Konto VALSYNC löschen. Geben Sie zur Bestätigung Ihr Passwort ein.",
+    "h2": "Wenn Sie nicht auf die App zugreifen können",
+    "p2": "Senden Sie eine E-Mail an <a href=\"mailto:abdullaheltiby@tutamail.com?subject=VALSYNC%20account%20deletion\">abdullaheltiby@tutamail.com</a> von der E-Mail-Adresse Ihres VALSYNC-Kontos und bitten Sie uns, es zu löschen. Möglicherweise bitten wir Sie, die Inhaberschaft zu bestätigen.",
+    "h3": "Welche Löschung entfernt",
+    "p3": "Durch das Löschen werden Ihre VALSYNC-Anmeldung, benannte Einladungsdatensätze und der Empfehlungsfortschritt entfernt. Wenn Sie über den Link einer anderen Person beigetreten sind, wird Ihr Konto nicht mehr auf die Gesamtzahl der Beitritte einer anderen Person angerechnet. Bereits erhaltene anonyme Analysen sind von Ihrem Konto getrennt. Weitere Daten und Löschanfragen finden Sie in unserer <a href=\"privacy.html\">Datenschutzerklärung</a>."
   }
 }
