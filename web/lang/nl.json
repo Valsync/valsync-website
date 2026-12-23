@@ -908,5 +908,16 @@
     "p2": "E-mail <a href=\"mailto:abdullaheltiby@tutamail.com?subject=VALSYNC%20account%20deletion\">abdullaheltiby@tutamail.com</a> vanuit uw VALSYNC account-e-mailadres en vraag ons om het te verwijderen. We kunnen u vragen om het eigendom te verifiëren.",
     "h3": "Wat verwijdering verwijdert",
     "p3": "Door te verwijderen worden uw VALSYNC-aanmelding, benoemde uitnodigingsrecords en verwijzingsvoortgang verwijderd. Als u lid bent geworden via de link van iemand anders, telt uw account niet langer mee voor het totaal van zijn of haar deelname. Reeds ontvangen anonieme analyses staan ​​los van uw account. Zie ons <a href=\"privacy.html\">Privacybeleid</a> voor andere gegevens en verwijderingsverzoeken."
+  },
+  "daily": {
+    "title_a": "Live gebruik.",
+    "title_b": "Vandaag.",
+    "utc_day": "UTC · {day}",
+    "active_today": "Vandaag actief",
+    "sessions_today": "Sessies vandaag",
+    "downloads_today": "Downloads vandaag",
+    "players_30d": "Spelers in de afgelopen 30 dagen",
+    "yesterday": "Gisteren: {n}",
+    "note": "Geteld per installatie, niet per persoon. Dagen zijn in UTC. Downloads combineren eerste openingen op Android en pc-downloads. Sessies gelden alleen voor Android."
   }
 }

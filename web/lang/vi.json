@@ -908,5 +908,16 @@
     "p2": "Gửi email đến <a href=\"mailto:abdullaheltiby@tutamail.com?subject=VALSYNC%20account%20deletion\">abdullaheltiby@tutamail.com</a> từ email tài khoản VALSYNC của bạn và yêu cầu chúng tôi xóa nó. Chúng tôi có thể yêu cầu bạn xác minh quyền sở hữu.",
     "h3": "Việc xóa nào sẽ xóa",
     "p3": "Việc xóa sẽ xóa thông tin đăng nhập VALSYNC của bạn, bản ghi lời mời được đặt tên và tiến trình giới thiệu. Nếu bạn tham gia thông qua liên kết của người khác, tài khoản của bạn không còn được tính vào tổng số người tham gia của họ. Phân tích ẩn danh đã nhận được tách biệt khỏi tài khoản của bạn. Xem <a href=\"privacy.html\">Chính sách quyền riêng tư</a> của chúng tôi để biết các yêu cầu xóa và dữ liệu khác."
+  },
+  "daily": {
+    "title_a": "Lượt dùng trực tiếp.",
+    "title_b": "Hôm nay.",
+    "utc_day": "UTC · {day}",
+    "active_today": "Hoạt động hôm nay",
+    "sessions_today": "Phiên hôm nay",
+    "downloads_today": "Lượt tải hôm nay",
+    "players_30d": "Người chơi trong 30 ngày qua",
+    "yesterday": "Hôm qua: {n}",
+    "note": "Tính theo lượt cài đặt, không theo từng người. Ngày tính theo giờ UTC. Lượt tải gồm lần mở đầu tiên trên Android cộng với lượt tải PC. Phiên chỉ tính trên Android."
   }
 }

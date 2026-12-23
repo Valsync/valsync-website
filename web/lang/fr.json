@@ -908,5 +908,16 @@
     "p2": "Envoyez un e-mail à <a href=\"mailto:abdullaheltiby@tutamail.com?subject=VALSYNC%20account%20deletion\">abdullaheltiby@tutamail.com</a> depuis l'e-mail de votre compte VALSYNC et demandez-nous de le supprimer. Nous pouvons vous demander de vérifier la propriété.",
     "h3": "Quelle suppression supprime",
     "p3": "La suppression supprime votre connexion VALSYNC, les enregistrements d'invitation nommés et la progression du parrainage. Si vous vous êtes inscrit via le lien de quelqu'un d'autre, votre compte ne compte plus dans le total des inscriptions. Les analyses anonymes déjà reçues sont distinctes de votre compte. Consultez notre <a href=\"privacy.html\">Politique de confidentialité</a> pour d'autres demandes de données et de suppression."
+  },
+  "daily": {
+    "title_a": "Activité en direct.",
+    "title_b": "Aujourd'hui.",
+    "utc_day": "UTC · {day}",
+    "active_today": "Actifs aujourd'hui",
+    "sessions_today": "Sessions aujourd'hui",
+    "downloads_today": "Téléchargements aujourd'hui",
+    "players_30d": "Joueurs sur les 30 derniers jours",
+    "yesterday": "Hier : {n}",
+    "note": "Compté par installation, et non par personne. Les jours sont en UTC. Les téléchargements combinent les premières ouvertures sur Android et les téléchargements PC. Les sessions concernent uniquement Android."
   }
 }

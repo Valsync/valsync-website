@@ -908,5 +908,16 @@
     "p2": "Trimiteți un e-mail la <a href=\"mailto:abdullaheltiby@tutamail.com?subject=VALSYNC%20account%20deletion\">abdullaheltiby@tutamail.com</a> din e-mailul contului dvs. VALSYNC și cereți-ne să-l ștergem. Vă putem solicita să verificați calitatea de proprietar.",
     "h3": "Ce ștergere elimină",
     "p3": "Ștergerea vă elimină autentificarea la VALSYNC, înregistrările invitațiilor cu nume și progresul recomandărilor. Dacă v-ați alăturat prin linkul altcuiva, contul dvs. nu mai contează pentru totalul înscris. Analizele anonime primite deja sunt separate de contul dvs. Consultați <a href=\"privacy.html\">Politica noastră de confidențialitate</a> pentru alte date și solicitări de ștergere."
+  },
+  "daily": {
+    "title_a": "Utilizare în direct.",
+    "title_b": "Astăzi.",
+    "utc_day": "UTC · {day}",
+    "active_today": "Activi astăzi",
+    "sessions_today": "Sesiuni astăzi",
+    "downloads_today": "Descărcări astăzi",
+    "players_30d": "Jucători în ultimele 30 de zile",
+    "yesterday": "Ieri: {n}",
+    "note": "Numărat per instalare, nu per persoană. Zilele sunt în UTC. Descărcările combină primele deschideri pe Android și descărcările pe PC. Sesiunile sunt doar pentru Android."
   }
 }

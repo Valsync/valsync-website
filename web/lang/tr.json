@@ -916,5 +916,16 @@
     "p2": "<a href=\"mailto:abdullaheltiby@tutamail.com?subject=VALSYNC%20account%20deletion\">abdullaheltiby@tutamail.com</a>'a, VALSYNC hesabınızın e-postasından e-posta gönderin ve silmemizi isteyin. Sizden mülkiyeti doğrulamanızı isteyebiliriz.",
     "h3": "Silme neyi kaldırır?",
     "p3": "Silme işlemi, VALSYNC oturum açma işleminizi, adlandırılmış davet kayıtlarınızı ve yönlendirme ilerleme durumunuzu kaldırır. Başka birinin bağlantısı aracılığıyla katıldıysanız, hesabınız artık bu kişinin birleştirilmiş toplamına dahil edilmez. Halihazırda alınan anonim analizler hesabınızdan ayrıdır. Diğer veriler ve silme talepleri için <a href=\"privacy.html\">Gizlilik Politikamıza</a> bakın."
+  },
+  "daily": {
+    "title_a": "Anlık kullanım.",
+    "title_b": "Bugün.",
+    "utc_day": "UTC · {day}",
+    "active_today": "Bugün aktif",
+    "sessions_today": "Bugünkü oturumlar",
+    "downloads_today": "Bugünkü indirmeler",
+    "players_30d": "Son 30 gündeki oyuncular",
+    "yesterday": "Dün: {n}",
+    "note": "Kişi başına değil, kurulum başına sayılır. Günler UTC saatine göredir. İndirmeler Android ilk açılışları ile PC indirmelerinin toplamıdır. Oturumlar yalnızca Android içindir."
   }
 }
