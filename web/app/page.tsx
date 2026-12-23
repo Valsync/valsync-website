@@ -4,6 +4,7 @@ import TravelingPhone from "@/components/phone/TravelingPhone";
 import FloatingDownload from "@/components/FloatingDownload";
 import Screens from "@/components/Screens";
 import StoreGallery from "@/components/StoreGallery";
+import DailyStats from "@/components/DailyStats";
 import Faq from "@/components/Faq";
 import Pricing from "@/components/Pricing";
 import FinalCta from "@/components/FinalCta";
@@ -19,6 +20,7 @@ export default function Home() {
       <Hero />
       <Screens />
       <StoreGallery />
+      <DailyStats />
       <Faq />
       <Pricing />
       <FinalCta />

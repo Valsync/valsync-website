@@ -908,5 +908,16 @@
     "p2": "Küldjön el egy e-mailt az <a href=\"mailto:abdullaheltiby@tutamail.com?subject=VALSYNC%20account%20deletion\">abdullaheltiby@tutamail.com</a> címre a VALSYNC-fiókjának e-mail-címéről, és kérje meg, hogy töröljük. Megkérhetjük Önt a tulajdonjog igazolására.",
     "h3": "Mit távolít el a törlés",
     "p3": "A törlés eltávolítja a VALSYNC-bejelentkezést, a megnevezett meghívórekordokat és a hivatkozás folyamatát. Ha valaki más linkjén keresztül csatlakozott, akkor fiókja többé nem számít bele a csatlakozások számába. A már beérkezett anonim elemzések elkülönülnek az Ön fiókjától. További adatokkal és törlési kérelmekkel kapcsolatban tekintse meg <a href=\"privacy.html\">Adatvédelmi szabályzatunkat</a>."
+  },
+  "daily": {
+    "title_a": "Élő használat.",
+    "title_b": "Ma.",
+    "utc_day": "UTC · {day}",
+    "active_today": "Ma aktívak",
+    "sessions_today": "Mai munkamenetek",
+    "downloads_today": "Mai letöltések",
+    "players_30d": "Játékosok az elmúlt 30 napban",
+    "yesterday": "Tegnap: {n}",
+    "note": "Telepítésenként számolva, nem személyenként. A napok UTC időzónában értendők. A letöltések az Android első megnyitásait és a PC-s letöltéseket összesítik. A munkamenetek csak Androidra vonatkoznak."
   }
 }

@@ -908,5 +908,16 @@
     "p2": "从您的 VALSYNC 帐户电子邮件发送电子邮件至 <a href=\"mailto:abdullaheltiby@tutamail.com?subject=VALSYNC%20account%20deletion\">abdullaheltiby@tutamail.com</a> 并要求我们将其删除。我们可能会要求您验证所有权。",
     "h3": "删除会删除什么",
     "p3": "删除操作将删除您的 VALSYNC 登录、指定邀请记录和推荐进度。如果您通过其他人的链接加入，您的帐户将不再计入他们的加入总数。已收到的匿名分析与您的帐户是分开的。有关其他数据和删除请求，请参阅我们的<a href=\"privacy.html\">隐私政策</a>。"
+  },
+  "daily": {
+    "title_a": "实时使用情况。",
+    "title_b": "今日。",
+    "utc_day": "UTC · {day}",
+    "active_today": "今日活跃",
+    "sessions_today": "今日会话",
+    "downloads_today": "今日下载",
+    "players_30d": "过去 30 天玩家数",
+    "yesterday": "昨日：{n}",
+    "note": "按安装量而非按人数统计。日期采用 UTC 时间。下载量包含 Android 首次打开和 PC 下载。会话仅统计 Android。"
   }
 }

@@ -908,5 +908,16 @@
     "p2": "VALSYNC アカウントのメールアドレスから <a href=\"mailto:abdullaheltiby@tutamail.com?subject=VALSYNC%20account%20deletion\">abdullaheltiby@tutamail.com</a> にメールを送信し、削除するよう依頼してください。所有権の確認をお願いする場合があります。",
     "h3": "削除によって削除されるもの",
     "p3": "削除すると、VALSYNC サインイン、名前付き招待レコード、および紹介の進行状況が削除されます。他の人のリンクを通じて参加した場合、あなたのアカウントはその参加者の合計にはカウントされなくなります。すでに受信した匿名の分析は、アカウントとは別のものです。その他のデータおよび削​​除リクエストについては、<a href=\"privacy.html\">プライバシー ポリシー</a>をご覧ください。"
+  },
+  "daily": {
+    "title_a": "ライブ利用状況。",
+    "title_b": "今日。",
+    "utc_day": "UTC · {day}",
+    "active_today": "今日のアクティブ数",
+    "sessions_today": "今日のセッション数",
+    "downloads_today": "今日のダウンロード数",
+    "players_30d": "過去30日間のプレイヤー",
+    "yesterday": "昨日: {n}",
+    "note": "人単位ではなくインストール単位で集計しています。日付はUTC基準です。ダウンロード数はAndroidでの初回起動とPC版のダウンロードの合計です。セッション数はAndroidのみ対象です。"
   }
 }

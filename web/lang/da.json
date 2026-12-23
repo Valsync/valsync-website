@@ -908,5 +908,16 @@
     "p2": "Send en e-mail til <a href=\"mailto:abdullaheltiby@tutamail.com?subject=VALSYNC%20account%20deletion\">abdullaheltiby@tutamail.com</a> fra din VALSYNC konto-e-mail og bed os om at slette den. Vi kan bede dig om at bekræfte ejerskabet.",
     "h3": "Hvad sletning fjerner",
     "p3": "Sletning fjerner dit VALSYNC-login, navngivne invitationsregistreringer og henvisningsstatus. Hvis du tilmeldte dig via en andens link, tæller din konto ikke længere med i deres samlede samlede tilmeldte. Anonyme analyser, der allerede er modtaget, er adskilt fra din konto. Se vores <a href=\"privacy.html\">Privatlivspolitik</a> for andre data- og sletningsanmodninger."
+  },
+  "daily": {
+    "title_a": "Live-brug.",
+    "title_b": "I dag.",
+    "utc_day": "UTC · {day}",
+    "active_today": "Aktive i dag",
+    "sessions_today": "Sessioner i dag",
+    "downloads_today": "Downloads i dag",
+    "players_30d": "Spillere de seneste 30 dage",
+    "yesterday": "I går: {n}",
+    "note": "Tælles pr. installation, ikke pr. person. Dage er i UTC. Downloads kombinerer første åbninger på Android og pc-downloads. Sessioner gælder kun Android."
   }
 }

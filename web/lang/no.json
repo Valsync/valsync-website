@@ -908,5 +908,16 @@
     "p2": "Send e-post til <a href=\"mailto:abdullaheltiby@tutamail.com?subject=VALSYNC%20account%20deletion\">abdullaheltiby@tutamail.com</a> fra din VALSYNC konto-e-post og be oss om å slette den. Vi kan be deg om å bekrefte eierskap.",
     "h3": "Hva sletting fjerner",
     "p3": "Sletting fjerner din VALSYNC pålogging, navngitte invitasjonsposter og henvisningsfremdrift. Hvis du ble med via en annens kobling, teller ikke kontoen din lenger mot totalen for medlemmene. Anonyme analyser som allerede er mottatt, er atskilt fra kontoen din. Se vår <a href=\"privacy.html\">Personvernerklæring</a> for andre data- og slettingsforespørsler."
+  },
+  "daily": {
+    "title_a": "Live-bruk.",
+    "title_b": "I dag.",
+    "utc_day": "UTC · {day}",
+    "active_today": "Aktive i dag",
+    "sessions_today": "Økter i dag",
+    "downloads_today": "Nedlastinger i dag",
+    "players_30d": "Spillere de siste 30 dagene",
+    "yesterday": "I går: {n}",
+    "note": "Telles per installasjon, ikke per person. Dager er i UTC. Nedlastinger kombinerer første åpninger på Android og PC-nedlastinger. Økter gjelder kun for Android."
   }
 }

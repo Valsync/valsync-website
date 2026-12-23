@@ -908,5 +908,16 @@
     "p2": "Pošlite e-mail na adresu <a href=\"mailto:abdullaheltiby@tutamail.com?subject=VALSYNC%20account%20deletion\">abdullaheltiby@tutamail.com</a> z e-mailu vášho účtu VALSYNC a požiadajte nás o jej odstránenie. Môžeme vás požiadať o overenie vlastníctva.",
     "h3": "Čo odstránenie odstráni",
     "p3": "Odstránenie odstráni vaše prihlásenie do VALSYNC, pomenované záznamy pozvánok a postup sprostredkovania. Ak ste sa pripojili prostredníctvom odkazu niekoho iného, ​​váš účet sa už nezapočítava do celkového počtu pripojených osôb. Už prijaté anonymné analýzy sú oddelené od vášho účtu. Ďalšie údaje a žiadosti o vymazanie nájdete v našich <a href=\"privacy.html\">Zásadách ochrany osobných údajov</a>."
+  },
+  "daily": {
+    "title_a": "Aktuálne využitie.",
+    "title_b": "Dnes.",
+    "utc_day": "UTC · {day}",
+    "active_today": "Aktívni dnes",
+    "sessions_today": "Relácie dnes",
+    "downloads_today": "Stiahnutia dnes",
+    "players_30d": "Hráči za posledných 30 dní",
+    "yesterday": "Včera: {n}",
+    "note": "Počítané na inštaláciu, nie na osobu. Dni sú v UTC. Stiahnutia kombinujú prvé otvorenia v systéme Android a stiahnutia pre PC. Relácie platia iba pre Android."
   }
 }

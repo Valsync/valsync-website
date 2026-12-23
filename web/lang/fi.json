@@ -908,5 +908,16 @@
     "p2": "Lähetä sähköpostia <a href=\"mailto:abdullaheltiby@tutamail.com?subject=VALSYNC%20account%20deletion\">abdullaheltiby@tutamail.com</a> tilistäsi VALSYNC ja pyydä meitä poistamaan se. Saatamme pyytää sinua vahvistamaan omistajuuden.",
     "h3": "Mitä poisto poistaa",
     "p3": "Poistaminen poistaa VALSYNC-kirjautumisesi, nimetyt kutsutietueet ja viittauksen edistymisen. Jos liityit jonkun muun linkin kautta, tiliäsi ei enää lasketa hänen liittymistään. Jo vastaanotettu anonyymi analytiikka on erillään tilistäsi. Katso <a href=\"privacy.html\">tietosuojakäytännöstämme</a> muita tietoja ja poistopyyntöjä."
+  },
+  "daily": {
+    "title_a": "Reaaliaikainen käyttö.",
+    "title_b": "Tänään.",
+    "utc_day": "UTC · {day}",
+    "active_today": "Aktiivisia tänään",
+    "sessions_today": "Istuntoja tänään",
+    "downloads_today": "Latauksia tänään",
+    "players_30d": "Pelaajia viimeisen 30 päivän aikana",
+    "yesterday": "Eilen: {n}",
+    "note": "Lasketaan asennusta kohden, ei henkilöä kohden. Päivät ovat UTC-aikaa. Lataukset yhdistävät Androidin ensimmäiset avaukset ja PC-lataukset. Istunnot koskevat vain Androidia."
   }
 }

@@ -908,5 +908,16 @@
     "p2": "VALSYNC 계정 이메일에서 <a href=\"mailto:abdullaheltiby@tutamail.com?subject=VALSYNC%20account%20deletion\">abdullaheltiby@tutamail.com</a>로 이메일을 보내 삭제를 요청하세요. 소유권 확인을 요청할 수도 있습니다.",
     "h3": "어떤 삭제로 제거되나요?",
     "p3": "삭제하면 VALSYNC 로그인, 명명된 초대 기록 및 추천 진행 상황이 제거됩니다. 다른 사람의 링크를 통해 가입한 경우 귀하의 계정은 더 이상 해당 사람의 총 가입 수에 포함되지 않습니다. 이미 수신된 익명 분석은 귀하의 계정과 별개입니다. 기타 데이터 및 삭제 요청에 대해서는 <a href=\"privacy.html\">개인정보 보호정책</a>을 참조하세요."
+  },
+  "daily": {
+    "title_a": "실시간 사용량.",
+    "title_b": "오늘.",
+    "utc_day": "UTC · {day}",
+    "active_today": "오늘 활성",
+    "sessions_today": "오늘 세션",
+    "downloads_today": "오늘 다운로드",
+    "players_30d": "최근 30일 플레이어",
+    "yesterday": "어제: {n}",
+    "note": "사람이 아닌 설치 기준으로 집계됩니다. 날짜는 UTC 기준입니다. 다운로드는 Android 최초 실행과 PC 다운로드의 합계입니다. 세션은 Android만 집계됩니다."
   }
 }

@@ -908,5 +908,16 @@
     "p2": "Skicka e-post till <a href=\"mailto:abdullaheltiby@tutamail.com?subject=VALSYNC%20account%20deletion\">abdullaheltiby@tutamail.com</a> från ditt VALSYNC-kontos e-post och be oss ta bort det. Vi kan be dig att verifiera äganderätten.",
     "h3": "Vad radering tar bort",
     "p3": "Radering tar bort din VALSYNC-inloggning, namngivna inbjudningsposter och hänvisningsförlopp. Om du gick med via någon annans länk, räknas ditt konto inte längre in i den totala summan. Anonyma analyser som redan tagits emot är separata från ditt konto. Se vår <a href=\"privacy.html\">Sekretesspolicy</a> för andra uppgifter och begäranden om radering."
+  },
+  "daily": {
+    "title_a": "Liveanvändning.",
+    "title_b": "Idag.",
+    "utc_day": "UTC · {day}",
+    "active_today": "Aktiva idag",
+    "sessions_today": "Sessioner idag",
+    "downloads_today": "Nedladdningar idag",
+    "players_30d": "Spelare senaste 30 dagarna",
+    "yesterday": "Igår: {n}",
+    "note": "Räknas per installation, inte per person. Dagar anges i UTC. Nedladdningar kombinerar första öppningar på Android och PC-nedladdningar. Sessioner gäller endast Android."
   }
 }

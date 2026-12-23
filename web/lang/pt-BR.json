@@ -908,5 +908,16 @@
     "p2": "Envie um e-mail para <a href=\"mailto:abdullaheltiby@tutamail.com?subject=VALSYNC%20account%20deletion\">abdullaheltiby@tutamail.com</a> do e-mail da sua conta VALSYNC e peça para excluí-lo. Podemos pedir que você verifique a propriedade.",
     "h3": "O que a exclusão remove",
     "p3": "A exclusão remove seu login VALSYNC, registros de convites nomeados e progresso de indicação. Se você se inscreveu através do link de outra pessoa, sua conta não conta mais para o total de adesão. As análises anônimas já recebidas são separadas da sua conta. Consulte nossa <a href=\"privacy.html\">Política de Privacidade</a> para outros dados e solicitações de exclusão."
+  },
+  "daily": {
+    "title_a": "Uso ao vivo.",
+    "title_b": "Hoje.",
+    "utc_day": "UTC · {day}",
+    "active_today": "Ativos hoje",
+    "sessions_today": "Sessões hoje",
+    "downloads_today": "Downloads hoje",
+    "players_30d": "Jogadores nos últimos 30 dias",
+    "yesterday": "Ontem: {n}",
+    "note": "Contado por instalação, não por pessoa. Os dias seguem o horário UTC. Downloads combinam primeiras aberturas no Android e downloads para PC. Sessões são apenas do Android."
   }
 }
