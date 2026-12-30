@@ -1,6 +1,6 @@
 # Netlify builds the Next app from source rather than serving the repo root.
 #
-# `publish = "."` served the whole repository — including web/app, web/components
+# `publish = "."` served the whole repository â€” including web/app, web/components
 # and web/lib, which made the site's source publicly fetchable at /web/lib/....
 # Building from web/ publishes only the export.
 #
@@ -18,6 +18,14 @@
 
 [build.environment]
   NODE_VERSION = "22"
+
+# The tier service (licences, support, PC update check) is a Supabase function. Installed apps
+# only know this address, so the backend can move without another app release.
+[[redirects]]
+  from = "/api/tier/*"
+  to = "https://ujwkumhgmgegzroaayow.supabase.co/functions/v1/valsync-tier/:splat"
+  status = 200
+  force = true
 
 [[headers]]
   for = "/app-ads.txt"
