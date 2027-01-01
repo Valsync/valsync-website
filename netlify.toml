@@ -27,6 +27,13 @@
   status = 200
   force = true
 
+# RevIQ hosts and updates the seller list for web ads. app-ads.txt (the Android app) stays separate.
+[[redirects]]
+  from = "/ads.txt"
+  to = "https://rev.iq/valsync.website/ads.txt"
+  status = 302
+  force = true
+
 [[headers]]
   for = "/app-ads.txt"
   [headers.values]
